@@ -132,3 +132,7 @@ MAILERS = {
 import os
 MEDIA_URL = '/media/'
 MEDIA_ROOT = os.path.join(BASE_DIR, 'media')
+
+
+# تنظیمات زرین‌پال (حالت تست)
+ZARINPAL_MERCHANT_ID = "00000000-0000-0000-0000-000000000000"
