@@ -1,0 +1,30 @@
+{% extends "shop/base.html" %}
+{% load persian_numbers %}
+{% block title %}{% if category %}{{ category.name }}{% else %}همه محصولات{% endif %}{% endblock %}
+
+{% block content %}
+    <h3 class="mb-4">{% if category %}{{ category.name }}{% else %}همه محصولات{% endif %}</h3>
+    <div class="row">
+        {% for product in products %}
+            <div class="col-3 mb-3"> <!-- ۴ ستون در هر ردیف -->
+                <div class="card product-card h-100 shadow-sm">
+                    {% if product.image %}
+                        <img src="{{ product.image.url }}" class="card-img-top" alt="{{ product.name }}" style="height: 120px; object-fit: contain; padding: 5px;">
+                    {% else %}
+                        <div class="bg-secondary text-white d-flex align-items-center justify-content-center" style="height: 120px; font-size: 12px;">بدون عکس</div>
+                    {% endif %}
+                    <div class="card-body text-center p-2">
+                        <h6 class="card-title" style="font-size: 0.85rem; height: 3.6rem; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical;" title="{{ product.name }}">
+                            <a href="{{ product.get_absolute_url }}" class="text-decoration-none text-dark">{{ product.name }}</a>
+                        </h6>
+                        <p class="card-text text-success fw-bold mb-1" style="font-size: 0.8rem;">{{ product.price }} تومان</p>
+<div class="text-muted mb-2" style="font-size: 0.65rem; line-height: 1.2;">{{ product.price|to_persian_words }} تومان</div>
+                        <a href="{{ product.get_absolute_url }}" class="btn btn-primary btn-sm w-100" style="font-size: 0.75rem;">مشاهده</a>
+                    </div>
+                </div>
+            </div>
+        {% empty %}
+            <div class="col-12"><div class="alert alert-info">هیچ محصولی در این دسته وجود ندارد.</div></div>
+        {% endfor %}
+    </div>
+{% endblock %}

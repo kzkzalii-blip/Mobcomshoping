@@ -1,0 +1,45 @@
+{% extends "shop/base.html" %}
+{% load persian_numbers %}
+{% block title %}سبد خرید{% endblock %}
+
+{% block content %}
+    <h2 class="mb-4">سبد خرید شما</h2>
+    {% if cart %}
+        <div class="table-responsive">
+            <table class="table table-bordered text-center align-middle">
+                <thead class="table-dark">
+                    <tr>
+                        <th>محصول</th>
+                        <th>تعداد</th>
+                        <th>قیمت واحد</th>
+                        <th>قیمت کل</th>
+                        <th>عملیات</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for item in cart %}
+                        <tr>
+                            <td>{{ item.product.name }}</td>
+                            <td>{{ item.quantity }}</td>
+                            <td>{{ item.price }} تومان</td>
+                            <td class="text-success fw-bold">{{ item.total_price }} تومان<br><small class="text-muted" style="font-size:0.7rem;">{{ item.total_price|to_persian_words }} تومان</small></td>
+                            <td>
+                                <a href="{% url 'shop:cart_remove' item.product.id %}" class="btn btn-danger btn-sm">حذف</a>
+                            </td>
+                        </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+        <div class="d-flex justify-content-between align-items-center mt-4">
+            <h4>مجموع کل: <span class="text-success">{{ cart.get_total_price }} تومان</span></h4>
+<p class="text-muted">{{ cart.get_total_price|to_persian_words }} تومان</p>
+            <a href="{% url 'shop:order_create' %}" class="btn btn-success btn-lg">ادامه فرآیند خرید</a>
+        </div>
+    {% else %}
+        <div class="alert alert-warning text-center">سبد خرید شما خالی است.</div>
+        <div class="text-center">
+            <a href="{% url 'shop:product_list' %}" class="btn btn-primary">بازگشت به فروشگاه</a>
+        </div>
+    {% endif %}
+{% endblock %}

@@ -1,0 +1,92 @@
+{% extends "shop/base.html" %}
+{% load persian_numbers %}
+{% block title %}ثبت سفارش
+<script id="provinces-data" type="application/json">{{ provinces_json|safe }}</script>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    var provincesData = JSON.parse(document.getElementById('provinces-data').textContent);
+    var provinceSelect = document.getElementById('id_province');
+    var citySelect = document.getElementById('id_city');
+    
+    function updateCities() {
+        var province = provinceSelect.value;
+        var currentCity = citySelect.value;
+        citySelect.innerHTML = '<option value="">--- انتخاب شهرستان ---</option>';
+        if (provincesData[province]) {
+            provincesData[province].forEach(function(city) {
+                var opt = document.createElement('option');
+                opt.value = city;
+                opt.textContent = city;
+                if (city === currentCity) opt.selected = true;
+                citySelect.appendChild(opt);
+            });
+        }
+    }
+    
+    provinceSelect.addEventListener('change', updateCities);
+    updateCities();
+});
+</script>
+{% endblock %}
+
+{% block content %}
+    <h2 class="mb-4">ثبت نهایی سفارش</h2>
+    <div class="row">
+        <div class="col-md-7">
+            <div class="card mb-4">
+                <div class="card-header bg-primary text-white">اطلاعات گیرنده</div>
+                <div class="card-body">
+                    <form method="post">
+                        {% csrf_token %}
+                        {{ form.as_p }}
+                        <button type="submit" class="btn btn-success btn-lg w-100 mt-3">ثبت نهایی و پرداخت</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-5">
+            <div class="card">
+                <div class="card-header bg-dark text-white">خلاصه سفارش</div>
+                <div class="card-body">
+                    <ul class="list-group list-group-flush mb-3">
+                        {% for item in cart %}
+                            <li class="list-group-item d-flex justify-content-between align-items-center">
+                                {{ item.product.name }} ({{ item.quantity }} عدد)
+                                <span class="fw-bold">{{ item.total_price }} تومان</span>
+                            </li>
+                        {% endfor %}
+                    </ul>
+                    <h4 class="text-success">مجموع کل: {{ cart.get_total_price }} تومان</h4>
+                    <small class="text-muted">{{ cart.get_total_price|to_persian_words }} تومان</small>
+                </div>
+            </div>
+        </div>
+    </div>
+
+<script id="provinces-data" type="application/json">{{ provinces_json|safe }}</script>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    var provincesData = JSON.parse(document.getElementById('provinces-data').textContent);
+    var provinceSelect = document.getElementById('id_province');
+    var citySelect = document.getElementById('id_city');
+    
+    function updateCities() {
+        var province = provinceSelect.value;
+        var currentCity = citySelect.value;
+        citySelect.innerHTML = '<option value="">--- انتخاب شهرستان ---</option>';
+        if (provincesData[province]) {
+            provincesData[province].forEach(function(city) {
+                var opt = document.createElement('option');
+                opt.value = city;
+                opt.textContent = city;
+                if (city === currentCity) opt.selected = true;
+                citySelect.appendChild(opt);
+            });
+        }
+    }
+    
+    provinceSelect.addEventListener('change', updateCities);
+    updateCities();
+});
+</script>
+{% endblock %}
