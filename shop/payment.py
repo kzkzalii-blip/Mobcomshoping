@@ -9,7 +9,7 @@ def send_payment_request(amount, description, callback_url, order_id):
         "amount": amount,
         "description": description,
         "callback_url": callback_url,
-        "metadata": {"order_id": order_id}
+        "metadata": {"order_id": str(order_id)}
     }
     headers = {"Content-Type": "application/json", "Accept": "application/json"}
     try:

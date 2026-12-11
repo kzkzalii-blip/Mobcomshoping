@@ -1,6 +1,14 @@
 nohup: ignoring input
 Watching for file changes with StatReloader
-[11/Dec/2026 02:02:55] "GET / HTTP/1.1" 200 4844
-[11/Dec/2026 02:02:58] "GET /cart/ HTTP/1.1" 200 3207
-[11/Dec/2026 02:02:59] "GET /checkout/ HTTP/1.1" 200 38111
-[11/Dec/2026 02:03:17] "POST /checkout/ HTTP/1.1" 200 2469
+Not Found: /favicon.ico
+[11/Dec/2026 04:14:21] "GET /favicon.ico HTTP/1.1" 404 4658
+[11/Dec/2026 04:14:23] "GET / HTTP/1.1" 200 4844
+[11/Dec/2026 04:14:23] "GET /media/products/2026/12/10/Screenshot_%DB%B2%DB%B0%DB%B2%DB%B6-%DB%B1%DB%B2-%DB%B0%DB%B6-%DB%B1%DB%B6-%DB%B0%DB%B0-%DB%B2%DB%B2-%DB%B2%DB%B6%DB%B8_ir.nasim.jpg HTTP/1.1" 304 0
+[11/Dec/2026 04:14:23] "GET /media/products/2026/12/10/Screenshot_%DB%B2%DB%B0%DB%B2%DB%B6-%DB%B1%DB%B2-%DB%B0%DB%B9-%DB%B0%DB%B3-%DB%B3%DB%B1-%DB%B2%DB%B0-%DB%B1%DB%B3%DB%B7_com.instagram.android.jpg HTTP/1.1" 304 0
+[11/Dec/2026 04:14:26] "GET /2/rntr-smson/ HTTP/1.1" 200 4555
+[11/Dec/2026 04:14:30] "POST /cart/add/2/ HTTP/1.1" 302 0
+[11/Dec/2026 04:14:30] "GET /cart/ HTTP/1.1" 200 3207
+[11/Dec/2026 04:14:32] "GET /checkout/ HTTP/1.1" 200 38111
+[11/Dec/2026 04:14:48] "POST /checkout/ HTTP/1.1" 302 0
+[11/Dec/2026 04:14:59] "GET /payment/callback/?Authority=S000000000000000000000000000000rzm3z&Status=OK HTTP/1.1" 200 2277
+[11/Dec/2026 04:15:14] "GET / HTTP/1.1" 200 4844

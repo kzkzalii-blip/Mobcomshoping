@@ -1,5 +1,5 @@
 from django.shortcuts import render, get_object_or_404
-from .models import Category, Product, OrderItem
+from .models import Category, Product, OrderItem, Order
 from .forms import OrderCreateForm
 from .payment import send_payment_request, verify_payment
 from django.urls import reverse
@@ -73,6 +73,8 @@ def order_create(request):
             )
             
             if success:
+                order.authority = authority_or_error
+                order.save()
                 cart.clear()
                 # انتقال کاربر به صفحه پرداخت زرین‌پال (Sandbox)
                 payment_url = f"https://sandbox.zarinpal.com/pg/StartPay/{authority_or_error}"
@@ -94,7 +96,7 @@ def payment_callback(request):
     
     # پیدا کردن سفارش بر اساس Authority (در یک پروژه واقعی باید Authority رو در دیتابیس ذخیره کنیم)
     # برای سادگی در این مرحله، فرض می‌کنیم آخرین سفارش پرداخت نشده است
-    order = Order.objects.filter(paid=False).last()
+    order = Order.objects.filter(authority=authority).first()
     if not order:
         return render(request, 'shop/orders/payment_failed.html', {'error': 'سفارشی برای تایید یافت نشد.'})
     

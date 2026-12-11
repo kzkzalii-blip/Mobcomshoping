@@ -55,6 +55,7 @@ class Order(models.Model):
     created = models.DateTimeField(auto_now_add=True, verbose_name="تاریخ ثبت")
     updated = models.DateTimeField(auto_now=True, verbose_name="آخرین ویرایش")
     national_id = models.CharField(max_length=10, verbose_name="کد ملی", default="", validators=[validate_iranian_national_id])
+    authority = models.CharField(max_length=50, blank=True, null=True, verbose_name="شناسه پرداخت زرین‌پال")
     paid = models.BooleanField(default=False, verbose_name="پرداخت شده")
 
     class Meta:
