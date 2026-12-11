@@ -3,55 +3,56 @@
 {% block title %}{{ product.name }}{% endblock %}
 
 {% block content %}
-    <div class="card">
-        <div class="card-body">
+    <div class="card shadow-sm border-0 rounded-4">
+        <div class="card-body p-4">
             <div class="row">
                 <div class="col-md-6 mb-4">
                     {% if product.image %}
-                        <img src="{{ product.image.url }}" class="img-fluid rounded" alt="{{ product.name }}">
+                        <img src="{{ product.image.url }}" class="img-fluid rounded-3 w-100" alt="{{ product.name }}">
                     {% else %}
-                        <div class="bg-secondary text-white d-flex align-items-center justify-content-center rounded" style="height: 300px;">بدون عکس</div>
+                        <div class="bg-light d-flex align-items-center justify-content-center rounded-3" style="height: 350px;">
+                            <span class="text-muted fs-4">بدون عکس</span>
+                        </div>
                     {% endif %}
                 </div>
                 <div class="col-md-6">
-                    <h2>{{ product.name }}</h2>
+                    <h2 class="fw-bold text-dark mb-3">{{ product.name }}</h2>
                     <hr>
-                    <p class="fs-3 text-success fw-bold mb-0">{{ product.price }} تومان</p>
-<p class="text-muted">{{ product.price|to_persian_words }} تومان</p>
-                    <p>{{ product.description|linebreaks }}</p>
-                    <p class="text-muted">موجودی: {{ product.stock }} عدد</p>
+                    <p class="fs-3 product-price mb-1">{{ product.price }} تومان</p>
+                    <p class="text-muted fs-5 mb-4">{{ product.price|to_persian_words }} تومان</p>
                     
-                    <!-- فرم افزودن به سبد خرید -->
+                    <p class="text-secondary" style="line-height: 1.8;">{{ product.description|linebreaks }}</p>
+                    <p class="text-muted mb-4">وضعیت موجودی: <strong>{{ product.stock }} عدد</strong></p>
+                    
                     <form action="{% url 'shop:cart_add' product.id %}" method="post" class="mt-4">
                         {% csrf_token %}
-                        <div class="row g-2">
+                        <div class="row g-3">
                             <div class="col-4">
-                                <div class="input-group">
+                                <div class="input-group input-group-lg">
                                     <button class="btn btn-outline-secondary" type="button" onclick="decrementQty()">-</button>
                                     <input type="number" name="quantity" id="qtyInput" value="1" min="1" max="{{ product.stock }}" class="form-control text-center">
                                     <button class="btn btn-outline-secondary" type="button" onclick="incrementQty()">+</button>
                                 </div>
                             </div>
                             <div class="col-8">
-                                <button type="submit" class="btn btn-success btn-lg w-100">افزودن به سبد خرید</button>
+                                <button type="submit" class="btn btn-primary-custom btn-lg w-100">افزودن به سبد خرید</button>
                             </div>
                         </div>
-                        
-                        <script>
-                            function incrementQty() {
-                                var input = document.getElementById('qtyInput');
-                                var max = parseInt(input.getAttribute('max'));
-                                if (parseInt(input.value) < max) input.value = parseInt(input.value) + 1;
-                            }
-                            function decrementQty() {
-                                var input = document.getElementById('qtyInput');
-                                if (parseInt(input.value) > 1) input.value = parseInt(input.value) - 1;
-                            }
-                        </script>
                     </form>
-                    
                 </div>
             </div>
         </div>
     </div>
+    
+    <script>
+        function incrementQty() {
+            var input = document.getElementById('qtyInput');
+            var max = parseInt(input.getAttribute('max'));
+            if (parseInt(input.value) < max) input.value = parseInt(input.value) + 1;
+        }
+        function decrementQty() {
+            var input = document.getElementById('qtyInput');
+            if (parseInt(input.value) > 1) input.value = parseInt(input.value) - 1;
+        }
+    </script>
 {% endblock %}
