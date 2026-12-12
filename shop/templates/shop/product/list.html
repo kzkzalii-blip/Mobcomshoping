@@ -3,7 +3,61 @@
 {% block title %}{% if category %}{{ category.name }}{% else %}همه محصولات{% endif %}{% endblock %}
 
 {% block content %}
+    <!-- اسلایدر داینامیک -->
+    <div id="heroSlider" class="carousel slide carousel-fade mb-4 shadow-sm rounded-4 overflow-hidden" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            {% for slider in sliders %}
+            <div class="carousel-item {% if forloop.first %}active{% endif %}" data-bs-interval="{{ slider.duration }}">
+                <div class="d-flex flex-column align-items-center justify-content-center text-white position-relative" style="height: 280px; {% if slider.image %}background-image: url('{{ slider.image.url }}'); background-size: cover; background-position: center;{% else %}background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);{% endif %}">
+                    {% if slider.image %}<div class="position-absolute w-100 h-100 bg-dark opacity-50"></div>{% endif %}
+                    
+                    <div class="text-center position-relative z-index-1 w-100 px-3">
+                        <h1 class="fw-bold mb-3" style="text-shadow: 2px 2px 4px rgba(0,0,0,0.8);">{{ slider.title }}</h1>
+                        <h4 class="fw-light" style="text-shadow: 1px 1px 3px rgba(0,0,0,0.8);">{{ slider.subtitle }}</h4>
+                    </div>
+                </div>
+            </div>
+            {% empty %}
+            <div class="carousel-item active">
+                <div class="d-flex align-items-center justify-content-center text-white" style="height: 280px; background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);">
+                    <div class="text-center">
+                        <h2 class="fw-bold mb-2">به کوروش استور خوش آمدید</h2>
+                    </div>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#heroSlider" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#heroSlider" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+    <!-- جستجو و مرتب‌سازی -->
+    <div class="row mb-4 align-items-center bg-white p-3 rounded-4 shadow-sm mx-0">
+        <div class="col-md-7 mb-2 mb-md-0">
+            <form method="get" action=".">
+                <div class="input-group">
+                    <input type="text" name="q" class="form-control" placeholder="جستجوی محصول..." value="{{ query|default:'' }}">
+                    <button class="btn btn-primary-custom" type="submit">جستجو</button>
+                </div>
+            </form>
+        </div>
+        <div class="col-md-5 text-end">
+            <form method="get" action="." class="d-inline-block w-100">
+                {% if query %}<input type="hidden" name="q" value="{{ query }}">{% endif %}
+                <select name="sort" class="form-select border-0 bg-light" onchange="this.form.submit()">
+                    <option value="newest" {% if sort_by == 'newest' %}selected{% endif %}>جدیدترین محصولات</option>
+                    <option value="price_asc" {% if sort_by == 'price_asc' %}selected{% endif %}>ارزان‌ترین</option>
+                    <option value="price_desc" {% if sort_by == 'price_desc' %}selected{% endif %}>گران‌ترین</option>
+                </select>
+            </form>
+        </div>
+    </div>
+
     <h3 class="mb-4 fw-bold text-dark">{% if category %}{{ category.name }}{% else %}جدیدترین محصولات{% endif %}</h3>
+    
     <div class="row">
         {% for product in products %}
             <div class="col-lg-3 col-md-4 col-6 mb-4">
@@ -28,7 +82,7 @@
                 </div>
             </div>
         {% empty %}
-            <div class="col-12"><div class="alert alert-info">هیچ محصولی در این دسته وجود ندارد.</div></div>
+            <div class="col-12"><div class="alert alert-info">هیچ محصولی یافت نشد.</div></div>
         {% endfor %}
     </div>
 {% endblock %}

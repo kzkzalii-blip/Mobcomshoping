@@ -1,5 +1,5 @@
 from django.shortcuts import render, get_object_or_404
-from .models import Category, Product, OrderItem, Order
+from .models import Category, Product, OrderItem, Order, Slider
 from .forms import OrderCreateForm
 from .payment import send_payment_request, verify_payment
 from django.urls import reverse
@@ -13,15 +13,33 @@ def product_list(request, category_slug=None):
     category = None
     categories = Category.objects.all()
     products = Product.objects.filter(available=True)
-    
+
+    # جستجو
+    query = request.GET.get('q')
+    if query:
+        products = products.filter(name__icontains=query)
+
+    # مرتب‌سازی
+    sort_by = request.GET.get('sort', 'newest')
+    if sort_by == 'price_asc':
+        products = products.order_by('price')
+    elif sort_by == 'price_desc':
+        products = products.order_by('-price')
+    else:
+        products = products.order_by('-created')
+
     if category_slug:
         category = get_object_or_404(Category, slug=category_slug)
         products = products.filter(category=category)
-        
+
+    sliders = Slider.objects.filter(is_active=True)
     return render(request, 'shop/product/list.html', {
+        'sliders': sliders,
         'category': category,
         'categories': categories,
-        'products': products
+        'products': products,
+        'query': query,
+        'sort_by': sort_by,
     })
 
 def product_detail(request, id, slug):

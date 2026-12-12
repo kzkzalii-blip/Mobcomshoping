@@ -1,77 +1,64 @@
 nohup: ignoring input
 Watching for file changes with StatReloader
-[11/Dec/2026 04:39:44] "GET / HTTP/1.1" 200 4951
-[11/Dec/2026 04:39:44] "GET /static/shop/css/style.css HTTP/1.1" 200 2007
-[11/Dec/2026 04:40:27] "GET /3/rntr-khn/ HTTP/1.1" 200 4766
-[11/Dec/2026 04:40:27] "GET /static/shop/css/style.css HTTP/1.1" 304 0
-[11/Dec/2026 04:40:42] "POST /cart/add/3/ HTTP/1.1" 302 0
-[11/Dec/2026 04:40:42] "GET /cart/ HTTP/1.1" 200 3568
-[11/Dec/2026 04:40:56] "GET / HTTP/1.1" 200 4951
-[11/Dec/2026 04:40:56] "GET /static/shop/css/style.css HTTP/1.1" 304 0
-[11/Dec/2026 04:41:01] "GET /2/rntr-smson/ HTTP/1.1" 200 4829
-[11/Dec/2026 04:41:23] "POST /cart/add/2/ HTTP/1.1" 302 0
-[11/Dec/2026 04:41:23] "GET /cart/ HTTP/1.1" 200 4151
-[11/Dec/2026 04:41:28] "GET /checkout/ HTTP/1.1" 200 38799
-[11/Dec/2026 04:41:28] "GET /static/shop/css/style.css HTTP/1.1" 304 0
-[11/Dec/2026 04:41:53] "POST /checkout/ HTTP/1.1" 302 0
-[11/Dec/2026 04:42:16] "GET /payment/callback/?Authority=S000000000000000000000000000000qn635&Status=OK HTTP/1.1" 200 2663
-[11/Dec/2026 04:42:16] "GET /static/shop/css/style.css HTTP/1.1" 304 0
-[11/Dec/2026 04:42:23] "GET / HTTP/1.1" 200 4951
-[11/Dec/2026 04:42:31] "GET /mobile-accessories/ HTTP/1.1" 200 3794
-[11/Dec/2026 04:42:34] "GET /lozm-gnb-motr/ HTTP/1.1" 200 3765
-[11/Dec/2026 04:42:36] "GET / HTTP/1.1" 200 4951
-[11/Dec/2026 04:42:45] "GET /3/rntr-khn/ HTTP/1.1" 200 4766
-[11/Dec/2026 04:42:48] "POST /cart/add/3/ HTTP/1.1" 302 0
-[11/Dec/2026 04:42:48] "GET /cart/ HTTP/1.1" 200 3568
-[11/Dec/2026 04:44:20] "GET /3/rntr-khn/ HTTP/1.1" 200 4766
-[11/Dec/2026 04:44:21] "GET /static/shop/css/style.css HTTP/1.1" 304 0
-[11/Dec/2026 04:44:23] "POST /cart/add/3/ HTTP/1.1" 302 0
-[11/Dec/2026 04:44:23] "GET /cart/ HTTP/1.1" 200 3564
-[11/Dec/2026 04:44:34] "GET / HTTP/1.1" 200 4951
-[11/Dec/2026 04:44:38] "GET / HTTP/1.1" 200 4951
-[11/Dec/2026 04:44:46] "GET /2/rntr-smson/ HTTP/1.1" 200 4829
-[11/Dec/2026 04:44:56] "POST /cart/add/2/ HTTP/1.1" 302 0
-[11/Dec/2026 04:44:56] "GET /cart/ HTTP/1.1" 200 4163
-[11/Dec/2026 04:45:02] "GET /checkout/ HTTP/1.1" 200 38805
-[11/Dec/2026 04:45:04] "GET / HTTP/1.1" 200 4951
-[11/Dec/2026 04:45:09] "GET /2/rntr-smson/ HTTP/1.1" 200 4829
-[11/Dec/2026 04:45:11] "POST /cart/add/2/ HTTP/1.1" 302 0
-[11/Dec/2026 04:45:11] "GET /cart/ HTTP/1.1" 200 4145
-[11/Dec/2026 04:45:11] "GET /static/shop/css/style.css HTTP/1.1" 304 0
-[11/Dec/2026 04:45:16] "GET /cart/remove/3/ HTTP/1.1" 302 0
-[11/Dec/2026 04:45:16] "GET /cart/ HTTP/1.1" 200 3576
-[11/Dec/2026 04:47:51] "GET / HTTP/1.1" 200 4951
-[11/Dec/2026 04:47:51] "GET /static/shop/css/style.css HTTP/1.1" 304 0
-[11/Dec/2026 04:47:53] "GET /2/rntr-smson/ HTTP/1.1" 200 4829
-[11/Dec/2026 04:47:56] "POST /cart/add/2/ HTTP/1.1" 302 0
-[11/Dec/2026 04:47:56] "GET /cart/ HTTP/1.1" 200 3596
-[12/Dec/2026 00:31:27] "GET / HTTP/1.1" 200 4951
-[12/Dec/2026 00:31:28] "GET /static/shop/css/style.css HTTP/1.1" 304 0
-[12/Dec/2026 00:31:28] "GET /media/products/2026/12/10/Screenshot_%DB%B2%DB%B0%DB%B2%DB%B6-%DB%B1%DB%B2-%DB%B0%DB%B6-%DB%B1%DB%B6-%DB%B0%DB%B0-%DB%B2%DB%B2-%DB%B2%DB%B6%DB%B8_ir.nasim.jpg HTTP/1.1" 304 0
-[12/Dec/2026 00:31:28] "GET /media/products/2026/12/10/Screenshot_%DB%B2%DB%B0%DB%B2%DB%B6-%DB%B1%DB%B2-%DB%B0%DB%B9-%DB%B0%DB%B3-%DB%B3%DB%B1-%DB%B2%DB%B0-%DB%B1%DB%B3%DB%B7_com.instagram.android.jpg HTTP/1.1" 304 0
-Not Found: /favicon.ico
-[12/Dec/2026 00:31:29] "GET /favicon.ico HTTP/1.1" 404 4658
-[12/Dec/2026 00:32:44] "GET /3/rntr-khn/ HTTP/1.1" 200 4766
-[12/Dec/2026 00:36:43] "GET / HTTP/1.1" 200 4951
-[12/Dec/2026 00:37:08] "GET /2/rntr-smson/ HTTP/1.1" 200 4829
-[12/Dec/2026 00:37:12] "GET / HTTP/1.1" 200 4951
-[12/Dec/2026 00:39:00] "GET / HTTP/1.1" 200 5161
-[12/Dec/2026 00:39:06] "GET /2/rntr-smson/ HTTP/1.1" 200 5039
-[12/Dec/2026 00:39:09] "POST /cart/add/2/ HTTP/1.1" 302 0
-[12/Dec/2026 00:39:09] "GET /cart/ HTTP/1.1" 200 3776
-[12/Dec/2026 00:39:22] "GET /checkout/ HTTP/1.1" 200 38694
-[12/Dec/2026 00:39:38] "POST /checkout/ HTTP/1.1" 302 0
-[12/Dec/2026 00:39:50] "GET /payment/callback/?Authority=S000000000000000000000000000000vwo6x&Status=OK HTTP/1.1" 200 2873
-[12/Dec/2026 00:39:57] "GET / HTTP/1.1" 200 5161
-[12/Dec/2026 01:11:33] "GET /cart/ HTTP/1.1" 200 2529
-[12/Dec/2026 01:11:35] "GET / HTTP/1.1" 200 5161
-[12/Dec/2026 01:11:37] "GET /3/rntr-khn/ HTTP/1.1" 200 4976
-[12/Dec/2026 01:11:40] "POST /cart/add/3/ HTTP/1.1" 302 0
-[12/Dec/2026 01:11:40] "GET /cart/ HTTP/1.1" 200 3778
-[12/Dec/2026 01:11:42] "GET / HTTP/1.1" 200 5161
-[12/Dec/2026 01:11:44] "GET /2/rntr-smson/ HTTP/1.1" 200 5039
-[12/Dec/2026 01:11:51] "POST /cart/add/2/ HTTP/1.1" 302 0
-[12/Dec/2026 01:11:52] "GET /cart/ HTTP/1.1" 200 4361
-[12/Dec/2026 01:11:56] "GET /checkout/ HTTP/1.1" 200 39009
-[12/Dec/2026 01:12:05] "POST /checkout/ HTTP/1.1" 302 0
-[12/Dec/2026 01:12:13] "GET /payment/callback/?Authority=S000000000000000000000000000000vwqdj&Status=OK HTTP/1.1" 200 2873
+[12/Dec/2026 05:44:31] "GET / HTTP/1.1" 200 14283
+[12/Dec/2026 05:44:31] "GET /media/products/2026/12/12/IMG_20261208_002233.jpg HTTP/1.1" 304 0
+[12/Dec/2026 05:44:31] "GET /media/products/2026/12/12/IMG_20261207_234206.jpg HTTP/1.1" 304 0
+[12/Dec/2026 05:44:31] "GET /media/products/2026/12/12/IMG_20261207_235311.jpg HTTP/1.1" 304 0
+[12/Dec/2026 05:44:31] "GET /media/products/2026/12/12/IMG_20261201_235632.jpg HTTP/1.1" 304 0
+[12/Dec/2026 05:44:32] "GET /media/sliders/IMG_20261209_021618.jpg HTTP/1.1" 304 0
+[12/Dec/2026 05:44:36] "GET /media/sliders/Screenshot_%DB%B2%DB%B0%DB%B2%DB%B6-%DB%B1%DB%B2-%DB%B0%DB%B4-%DB%B2%DB%B0-%DB%B1%DB%B9-%DB%B2%DB%B0-%DB%B0%DB%B2%DB%B6_com.instagram.android.jpg HTTP/1.1" 304 0
+[12/Dec/2026 05:44:38] "GET /media/sliders/Screenshot_%DB%B2%DB%B0%DB%B2%DB%B6-%DB%B1%DB%B2-%DB%B0%DB%B9-%DB%B1%DB%B7-%DB%B5%DB%B5-%DB%B5%DB%B3-%DB%B2%DB%B0%DB%B1_ir.basalam.app.jpg HTTP/1.1" 304 0
+[12/Dec/2026 05:44:42] "GET /media/sliders/IMG_20261207_204035.jpg HTTP/1.1" 304 0
+[12/Dec/2026 05:44:50] "GET /mobile-accessories/ HTTP/1.1" 200 8905
+[12/Dec/2026 05:44:53] "GET /ssor/ HTTP/1.1" 200 11876
+[12/Dec/2026 05:44:59] "GET / HTTP/1.1" 200 14283
+[12/Dec/2026 05:45:05] "GET /admin/login/?next=/admin HTTP/1.1" 302 0
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+[12/Dec/2026 05:45:05] "GET /admin/ HTTP/1.1" 200 24228
+[12/Dec/2026 05:45:05] "GET /static/vendor/fontawesome-free/css/all.min.css HTTP/1.1" 304 0
+[12/Dec/2026 05:45:05] "GET /static/vendor/bootswatch/darkly/bootstrap.rtl.min.css HTTP/1.1" 304 0
+[12/Dec/2026 05:45:05] "GET /static/jazzmin/css/main.css HTTP/1.1" 304 0
+[12/Dec/2026 05:45:05] "GET /static/vendor/adminlte/css/adminlte-colors-v3.rtl.min.css HTTP/1.1" 304 0
+[12/Dec/2026 05:45:05] "GET /static/vendor/adminlte/css/adminlte.rtl.min.css HTTP/1.1" 304 0
+[12/Dec/2026 05:45:05] "GET /static/jazzmin/js/colour-mode.js HTTP/1.1" 304 0
+[12/Dec/2026 05:45:05] "GET /static/vendor/tom-select/tom-select.bootstrap5.min.css HTTP/1.1" 304 0
+[12/Dec/2026 05:45:05] "GET /static/vendor/flatpickr/flatpickr.min.css HTTP/1.1" 304 0
+[12/Dec/2026 05:45:05] "GET /static/vendor/adminlte/css/adminlte-select2.rtl.min.css HTTP/1.1" 304 0
+[12/Dec/2026 05:45:05] "GET /static/vendor/adminlte/img/AdminLTELogo.png HTTP/1.1" 304 0
+[12/Dec/2026 05:45:05] "GET /static/vendor/adminlte/js/adminlte.min.js HTTP/1.1" 304 0
+[12/Dec/2026 05:45:05] "GET /static/vendor/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 304 0
+[12/Dec/2026 05:45:05] "GET /static/jazzmin/js/main.js HTTP/1.1" 304 0
+[12/Dec/2026 05:45:05] "GET /static/vendor/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 304 0
+[12/Dec/2026 05:45:05] "GET /static/vendor/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+[12/Dec/2026 05:45:14] "GET /admin/shop/slider/ HTTP/1.1" 200 25324
+[12/Dec/2026 05:45:14] "GET /admin/jsi18n/ HTTP/1.1" 200 12738
+[12/Dec/2026 05:45:14] "GET /static/vendor/tom-select/tom-select.complete.min.js HTTP/1.1" 304 0
+[12/Dec/2026 05:45:14] "GET /static/jazzmin/js/change_list.js HTTP/1.1" 304 0
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+[12/Dec/2026 05:45:30] "GET /admin/shop/slider/add/ HTTP/1.1" 200 21477
+[12/Dec/2026 05:45:30] "GET /admin/jsi18n/ HTTP/1.1" 200 12738
+[12/Dec/2026 05:45:30] "GET /static/vendor/flatpickr/flatpickr.min.js HTTP/1.1" 304 0
+[12/Dec/2026 05:45:30] "GET /static/jazzmin/js/change_form.js HTTP/1.1" 304 0
+[12/Dec/2026 05:48:30] "POST /admin/shop/slider/add/ HTTP/1.1" 302 0
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+[12/Dec/2026 05:48:30] "GET /admin/shop/slider/ HTTP/1.1" 200 26882
+[12/Dec/2026 05:48:30] "GET /admin/jsi18n/ HTTP/1.1" 200 12738
+[12/Dec/2026 05:48:30] "GET /media/sliders/Screenshot_%DB%B2%DB%B0%DB%B2%DB%B6-%DB%B1%DB%B2-%DB%B0%DB%B4-%DB%B2%DB%B0-%DB%B1%DB%B9-%DB%B2%DB%B0-%DB%B0%DB%B2%DB%B6_com.instagram.android.jpg HTTP/1.1" 304 0
+[12/Dec/2026 05:48:30] "GET /media/sliders/IMG_20261207_204035.jpg HTTP/1.1" 304 0
+[12/Dec/2026 05:48:30] "GET /media/sliders/IMG_20261201_013739.jpg HTTP/1.1" 200 4467784
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+[12/Dec/2026 05:49:37] "GET /admin/shop/slider/add/ HTTP/1.1" 200 21477
+[12/Dec/2026 05:49:37] "GET /admin/jsi18n/ HTTP/1.1" 200 12738
+[12/Dec/2026 05:49:55] "GET / HTTP/1.1" 200 15174
+[12/Dec/2026 05:50:09] "GET /media/sliders/IMG_20261201_013739.jpg HTTP/1.1" 304 0

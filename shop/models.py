@@ -85,3 +85,20 @@ class OrderItem(models.Model):
 
     def get_cost(self):
         return self.price * self.quantity
+
+
+class Slider(models.Model):
+    title = models.CharField(max_length=100, verbose_name="عنوان اصلی")
+    subtitle = models.CharField(max_length=200, blank=True, verbose_name="زیرعنوان")
+    image = models.ImageField(upload_to='sliders/', blank=True, null=True, verbose_name="عکس اسلاید")
+    is_active = models.BooleanField(default=True, verbose_name="فعال باشد")
+    order = models.PositiveIntegerField(default=0, verbose_name="ترتیب نمایش")
+    duration = models.PositiveIntegerField(default=4000, verbose_name="مدت زمان نمایش (میلی‌ثانیه)")
+
+    class Meta:
+        verbose_name = "اسلاید"
+        verbose_name_plural = "اسلایدها"
+        ordering = ['order']
+
+    def __str__(self):
+        return self.title
