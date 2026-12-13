@@ -53,3 +53,27 @@ To https://github.com/kzkzalii-blip/Mobcomshoping.git
  create mode 100644 shop/static/shop/css/style.css
 To https://github.com/kzkzalii-blip/Mobcomshoping.git
    52a2bcf..c1293a7  main -> main
+[main 4127bd0] Auto-commit: 2026-12-12 12:00
+ 26 files changed, 308 insertions(+), 110 deletions(-)
+ create mode 100644 backup/shop_backup_20261212_0334.tar.gz
+ create mode 100644 backup/shop_backup_20261212_0408.tar.gz
+ create mode 100644 backup/shop_backup_20261212_0418.tar.gz
+ create mode 100644 backup/shop_backup_20261212_0431.tar.gz
+ create mode 100644 backup/shop_backup_20261212_0501.tar.gz
+ create mode 100644 backup/shop_backup_20261212_0518.tar.gz
+ create mode 100644 backup/shop_backup_20261212_0541.tar.gz
+ create mode 100644 media/products/2026/12/12/IMG_20261201_235632.jpg
+ create mode 100644 media/products/2026/12/12/IMG_20261207_234206.jpg
+ create mode 100644 media/products/2026/12/12/IMG_20261207_235311.jpg
+ create mode 100644 media/products/2026/12/12/IMG_20261208_002233.jpg
+ create mode 100644 media/sliders/IMG_20261201_013739.jpg
+ create mode 100644 media/sliders/IMG_20261207_204035.jpg
+ create mode 100644 media/sliders/IMG_20261209_021618.jpg
+ create mode 100644 "media/sliders/Screenshot_\333\262\333\260\333\262\333\266-\333\261\333\262-\333\260\333\264-\333\262\333\260-\333\261\333\271-\333\262\333\260-\333\260\333\262\333\266_com.instagram.android.jpg"
+ create mode 100644 "media/sliders/Screenshot_\333\262\333\260\333\262\333\266-\333\261\333\262-\333\260\333\271-\333\261\333\267-\333\265\333\265-\333\265\333\263-\333\262\333\260\333\261_ir.basalam.app.jpg"
+ create mode 100644 shop/migrations/0006_slider.py
+ create mode 100644 shop/migrations/0007_slider_duration.py
+error: RPC failed; curl 55 OpenSSL SSL_read: OpenSSL/3.6.5: error:0A000126:SSL routines::unexpected eof while reading, errno 0
+send-pack: unexpected disconnect while reading sideband packet
+fatal: the remote end hung up unexpectedly
+Everything up-to-date
