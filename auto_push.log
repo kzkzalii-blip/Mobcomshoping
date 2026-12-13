@@ -77,3 +77,28 @@ error: RPC failed; curl 55 OpenSSL SSL_read: OpenSSL/3.6.5: error:0A000126:SSL r
 send-pack: unexpected disconnect while reading sideband packet
 fatal: the remote end hung up unexpectedly
 Everything up-to-date
+[main 21e7410] Auto-commit: 2026-12-13 12:00
+ 31 files changed, 665 insertions(+), 87 deletions(-)
+ create mode 100644 backup/shop_backup_20261213_0517.tar.gz
+ create mode 100644 backup/shop_backup_20261213_0747.tar.gz
+ create mode 100644 backup/shop_backup_20261213_0809.tar.gz
+ create mode 100644 backup/shop_backup_20261213_0816.tar.gz
+ create mode 100644 backup/shop_backup_20261213_0853.tar.gz
+ create mode 100644 backup/shop_backup_20261213_0913.tar.gz
+ create mode 100644 backup/shop_backup_20261213_0929.tar.gz
+ create mode 100644 backup/shop_backup_20261213_0949.tar.gz
+ create mode 100644 "media/ads/2026/12/13/Screenshot_\333\262\333\260\333\262\333\266-\333\261\333\262-\333\260\333\263-\333\260\333\264-\333\264\333\270-\333\261\333\264-\333\260\333\260\333\270_ir.divar.jpg"
+ create mode 100644 "media/ads/2026/12/13/Screenshot_\333\262\333\260\333\262\333\266-\333\261\333\262-\333\261\333\262-\333\261\333\262-\333\260\333\264-\333\261\333\267-\333\260\333\266\333\264_com.instagram.android.jpg"
+ create mode 100644 "media/ads/gallery/2026/12/13/Screenshot_\333\262\333\260\333\262\333\266-\333\261\333\262-\333\261\333\262-\333\260\333\264-\333\260\333\260-\333\265\333\260-\333\266\333\265\333\271_com.android.chrome.jpg"
+ create mode 100644 "media/ads/gallery/2026/12/13/Screenshot_\333\262\333\260\333\262\333\266-\333\261\333\262-\333\261\333\262-\333\260\333\264-\333\264\333\260-\333\265\333\263-\333\264\333\271\333\260_com.android.chrome.jpg"
+ create mode 100644 "media/ads/gallery/2026/12/13/Screenshot_\333\262\333\260\333\262\333\266-\333\261\333\262-\333\261\333\262-\333\260\333\264-\333\265\333\261-\333\260\333\260-\333\271\333\263\333\267_com.android.chrome.jpg"
+ create mode 100644 shop/migrations/0008_adaccesscode_adcategory_ad.py
+ create mode 100644 shop/migrations/0009_adimage.py
+ create mode 100644 shop/migrations/0010_ad_expires_at_ad_renewed_at_adaccesscode_valid_from_and_more.py
+ create mode 100644 shop/migrations/0011_advertiserledger_expires_at_and_more.py
+ create mode 100644 shop/templates/shop/ads/create.html
+ create mode 100644 shop/templates/shop/ads/detail.html
+ create mode 100644 shop/templates/shop/ads/list.html
+ create mode 100644 shop/templatetags/jalali_date.py
+To https://github.com/kzkzalii-blip/Mobcomshoping.git
+   1c691fc..21e7410  main -> main
