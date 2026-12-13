@@ -1,0 +1,29 @@
+{% extends "shop/base.html" %}
+{% block title %}ثبت آگهی جدید{% endblock %}
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-8">
+        <div class="card shadow-sm rounded-4">
+            <div class="card-body p-4">
+                <h3 class="fw-bold mb-4">ثبت آگهی جدید</h3>
+                {% if error %}<div class="alert alert-danger">{{ error }}</div>{% endif %}
+                {% if success %}<div class="alert alert-success">{{ success }}</div>{% endif %}
+                <form method="post" enctype="multipart/form-data">
+                    {% csrf_token %}
+                    <div class="mb-3"><label class="form-label">کد دسترسی:</label><input type="text" name="access_code" class="form-control" required></div>
+                    <div class="mb-3"><label class="form-label">دسته‌بندی:</label><select name="category" class="form-select" required>{% for cat in categories %}<option value="{{ cat.id }}">{{ cat.name }}</option>{% endfor %}</select></div>
+                    <div class="mb-3"><label class="form-label">عنوان:</label><input type="text" name="title" class="form-control" required></div>
+                    <div class="mb-3"><label class="form-label">توضیحات:</label><textarea name="description" class="form-control" rows="4" required></textarea></div>
+                    <div class="row">
+                        <div class="col-md-6 mb-3"><label class="form-label">قیمت:</label><input type="number" name="price" class="form-control"></div>
+                        <div class="col-md-6 mb-3"><label class="form-label">شماره تماس:</label><input type="text" name="phone" class="form-control" required></div>
+                    </div>
+                    <div class="mb-3"><label class="form-label">عکس اصلی:</label><input type="file" name="image" class="form-control" accept="image/*"></div>
+                    <div class="mb-4"><label class="form-label">گالری عکس (چند عکس):</label><input type="file" name="gallery_images" class="form-control" accept="image/*" multiple></div>
+                    <button type="submit" class="btn btn-primary-custom w-100 btn-lg">ثبت آگهی</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

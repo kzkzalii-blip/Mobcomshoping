@@ -18,6 +18,7 @@
                 </button>
                 <ul class="dropdown-menu shadow">
                     <li><a class="dropdown-item" href="{% url 'shop:product_list' %}">همه محصولات</a></li>
+                        <li><a class="dropdown-item" href="{% url 'shop:ad_list' %}">تبلیغات و آگهی‌ها</a></li>
                     {% for c in categories %}
                         <li><a class="dropdown-item" href="{{ c.get_absolute_url }}">{{ c.name }}</a></li>
                     {% endfor %}

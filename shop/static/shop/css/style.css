@@ -106,3 +106,19 @@ footer {
 .custom-toggler .navbar-toggler-icon {
     background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 32 32' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(255, 255, 255, 1)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 8h24M4 16h24M4 24h24'/%3E%3C/svg%3E");
 }
+
+
+/* رنگ‌های جدید فونت */
+body { color: #2c3e50; }
+h1, h2, h3, h4, h5, h6 { color: #0a2540; }
+.product-price { color: #d63384 !important; font-weight: 700; }
+.product-title a { color: #1a1a2e !important; }
+.product-title a:hover { color: #d63384 !important; }
+.sidebar a, .dropdown-item { color: #1a1a2e !important; }
+a { color: #d63384; }
+a:hover { color: #a02c5f; }
+.btn-primary-custom { background: linear-gradient(135deg, #d63384, #a02c5f); border: none; }
+.price-with-dots { font-size: 1.05rem; font-weight: 800; color: #d63384; }
+.price-with-words { font-size: 0.7rem; color: #6c757d; }
+.zoomable { transition: transform 0.3s; cursor: zoom-in; }
+.zoomable:hover { transform: scale(1.03); }

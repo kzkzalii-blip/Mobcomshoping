@@ -1,64 +1,124 @@
 nohup: ignoring input
 Watching for file changes with StatReloader
-[12/Dec/2026 05:44:31] "GET / HTTP/1.1" 200 14283
-[12/Dec/2026 05:44:31] "GET /media/products/2026/12/12/IMG_20261208_002233.jpg HTTP/1.1" 304 0
-[12/Dec/2026 05:44:31] "GET /media/products/2026/12/12/IMG_20261207_234206.jpg HTTP/1.1" 304 0
-[12/Dec/2026 05:44:31] "GET /media/products/2026/12/12/IMG_20261207_235311.jpg HTTP/1.1" 304 0
-[12/Dec/2026 05:44:31] "GET /media/products/2026/12/12/IMG_20261201_235632.jpg HTTP/1.1" 304 0
-[12/Dec/2026 05:44:32] "GET /media/sliders/IMG_20261209_021618.jpg HTTP/1.1" 304 0
-[12/Dec/2026 05:44:36] "GET /media/sliders/Screenshot_%DB%B2%DB%B0%DB%B2%DB%B6-%DB%B1%DB%B2-%DB%B0%DB%B4-%DB%B2%DB%B0-%DB%B1%DB%B9-%DB%B2%DB%B0-%DB%B0%DB%B2%DB%B6_com.instagram.android.jpg HTTP/1.1" 304 0
-[12/Dec/2026 05:44:38] "GET /media/sliders/Screenshot_%DB%B2%DB%B0%DB%B2%DB%B6-%DB%B1%DB%B2-%DB%B0%DB%B9-%DB%B1%DB%B7-%DB%B5%DB%B5-%DB%B5%DB%B3-%DB%B2%DB%B0%DB%B1_ir.basalam.app.jpg HTTP/1.1" 304 0
-[12/Dec/2026 05:44:42] "GET /media/sliders/IMG_20261207_204035.jpg HTTP/1.1" 304 0
-[12/Dec/2026 05:44:50] "GET /mobile-accessories/ HTTP/1.1" 200 8905
-[12/Dec/2026 05:44:53] "GET /ssor/ HTTP/1.1" 200 11876
-[12/Dec/2026 05:44:59] "GET / HTTP/1.1" 200 14283
-[12/Dec/2026 05:45:05] "GET /admin/login/?next=/admin HTTP/1.1" 302 0
+[13/Dec/2026 09:54:19] "GET /ads/2/ HTTP/1.1" 200 1849
+[13/Dec/2026 09:55:29] "GET / HTTP/1.1" 200 16617
+[13/Dec/2026 09:55:29] "GET /media/ads/2026/12/13/Screenshot_%DB%B2%DB%B0%DB%B2%DB%B6-%DB%B1%DB%B2-%DB%B1%DB%B2-%DB%B1%DB%B2-%DB%B0%DB%B4-%DB%B1%DB%B7-%DB%B0%DB%B6%DB%B4_com.instagram.android.jpg HTTP/1.1" 304 0
+[13/Dec/2026 09:55:29] "GET /media/ads/2026/12/13/Screenshot_%DB%B2%DB%B0%DB%B2%DB%B6-%DB%B1%DB%B2-%DB%B0%DB%B3-%DB%B0%DB%B4-%DB%B4%DB%B8-%DB%B1%DB%B4-%DB%B0%DB%B0%DB%B8_ir.divar.jpg HTTP/1.1" 304 0
+[13/Dec/2026 09:55:54] "GET /ads/1/ HTTP/1.1" 200 1849
+[13/Dec/2026 09:55:58] "GET /ads/2/ HTTP/1.1" 200 1849
+[13/Dec/2026 09:56:02] "GET /7/rdnbnd/ HTTP/1.1" 200 4447
+[13/Dec/2026 09:56:06] "GET /6/aakk/ HTTP/1.1" 200 4434
+[13/Dec/2026 09:56:16] "GET /7/rdnbnd/ HTTP/1.1" 200 4447
+[13/Dec/2026 09:56:45] "GET /ads/2/ HTTP/1.1" 200 1849
+[13/Dec/2026 09:56:48] "GET /ads/2/ HTTP/1.1" 200 1849
+[13/Dec/2026 09:56:50] "GET /ads/2/ HTTP/1.1" 200 1849
+[13/Dec/2026 09:56:58] "GET /admin/login/?next=/admin HTTP/1.1" 302 0
 JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
-[12/Dec/2026 05:45:05] "GET /admin/ HTTP/1.1" 200 24228
-[12/Dec/2026 05:45:05] "GET /static/vendor/fontawesome-free/css/all.min.css HTTP/1.1" 304 0
-[12/Dec/2026 05:45:05] "GET /static/vendor/bootswatch/darkly/bootstrap.rtl.min.css HTTP/1.1" 304 0
-[12/Dec/2026 05:45:05] "GET /static/jazzmin/css/main.css HTTP/1.1" 304 0
-[12/Dec/2026 05:45:05] "GET /static/vendor/adminlte/css/adminlte-colors-v3.rtl.min.css HTTP/1.1" 304 0
-[12/Dec/2026 05:45:05] "GET /static/vendor/adminlte/css/adminlte.rtl.min.css HTTP/1.1" 304 0
-[12/Dec/2026 05:45:05] "GET /static/jazzmin/js/colour-mode.js HTTP/1.1" 304 0
-[12/Dec/2026 05:45:05] "GET /static/vendor/tom-select/tom-select.bootstrap5.min.css HTTP/1.1" 304 0
-[12/Dec/2026 05:45:05] "GET /static/vendor/flatpickr/flatpickr.min.css HTTP/1.1" 304 0
-[12/Dec/2026 05:45:05] "GET /static/vendor/adminlte/css/adminlte-select2.rtl.min.css HTTP/1.1" 304 0
-[12/Dec/2026 05:45:05] "GET /static/vendor/adminlte/img/AdminLTELogo.png HTTP/1.1" 304 0
-[12/Dec/2026 05:45:05] "GET /static/vendor/adminlte/js/adminlte.min.js HTTP/1.1" 304 0
-[12/Dec/2026 05:45:05] "GET /static/vendor/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 304 0
-[12/Dec/2026 05:45:05] "GET /static/jazzmin/js/main.js HTTP/1.1" 304 0
-[12/Dec/2026 05:45:05] "GET /static/vendor/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 304 0
-[12/Dec/2026 05:45:05] "GET /static/vendor/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+[13/Dec/2026 09:56:58] "GET /admin/ HTTP/1.1" 200 27199
 JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
 JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+[13/Dec/2026 09:57:08] "GET /admin/shop/ad/add/ HTTP/1.1" 200 33866
+[13/Dec/2026 09:57:08] "GET /admin/jsi18n/ HTTP/1.1" 200 12738
 JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
 JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
-JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
-[12/Dec/2026 05:45:14] "GET /admin/shop/slider/ HTTP/1.1" 200 25324
-[12/Dec/2026 05:45:14] "GET /admin/jsi18n/ HTTP/1.1" 200 12738
-[12/Dec/2026 05:45:14] "GET /static/vendor/tom-select/tom-select.complete.min.js HTTP/1.1" 304 0
-[12/Dec/2026 05:45:14] "GET /static/jazzmin/js/change_list.js HTTP/1.1" 304 0
+[13/Dec/2026 09:57:14] "GET /admin/shop/ad/add/ HTTP/1.1" 200 33866
+[13/Dec/2026 09:57:14] "GET /admin/jsi18n/ HTTP/1.1" 200 12738
 JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
 JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
-[12/Dec/2026 05:45:30] "GET /admin/shop/slider/add/ HTTP/1.1" 200 21477
-[12/Dec/2026 05:45:30] "GET /admin/jsi18n/ HTTP/1.1" 200 12738
-[12/Dec/2026 05:45:30] "GET /static/vendor/flatpickr/flatpickr.min.js HTTP/1.1" 304 0
-[12/Dec/2026 05:45:30] "GET /static/jazzmin/js/change_form.js HTTP/1.1" 304 0
-[12/Dec/2026 05:48:30] "POST /admin/shop/slider/add/ HTTP/1.1" 302 0
+[13/Dec/2026 09:57:23] "GET /admin/shop/adcategory/add/ HTTP/1.1" 200 18112
+[13/Dec/2026 09:57:23] "GET /admin/jsi18n/ HTTP/1.1" 200 12738
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+[13/Dec/2026 09:57:45] "GET /admin/shop/advertiserledger/add/ HTTP/1.1" 200 27759
+[13/Dec/2026 09:57:45] "GET /admin/jsi18n/ HTTP/1.1" 200 12738
+[13/Dec/2026 09:58:31] "POST /admin/shop/advertiserledger/add/ HTTP/1.1" 302 0
 JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
 JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
 JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
 JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
 JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
-[12/Dec/2026 05:48:30] "GET /admin/shop/slider/ HTTP/1.1" 200 26882
-[12/Dec/2026 05:48:30] "GET /admin/jsi18n/ HTTP/1.1" 200 12738
-[12/Dec/2026 05:48:30] "GET /media/sliders/Screenshot_%DB%B2%DB%B0%DB%B2%DB%B6-%DB%B1%DB%B2-%DB%B0%DB%B4-%DB%B2%DB%B0-%DB%B1%DB%B9-%DB%B2%DB%B0-%DB%B0%DB%B2%DB%B6_com.instagram.android.jpg HTTP/1.1" 304 0
-[12/Dec/2026 05:48:30] "GET /media/sliders/IMG_20261207_204035.jpg HTTP/1.1" 304 0
-[12/Dec/2026 05:48:30] "GET /media/sliders/IMG_20261201_013739.jpg HTTP/1.1" 200 4467784
+[13/Dec/2026 09:58:31] "GET /admin/shop/advertiserledger/ HTTP/1.1" 200 29089
+[13/Dec/2026 09:58:31] "GET /admin/jsi18n/ HTTP/1.1" 200 12738
 JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
 JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
-[12/Dec/2026 05:49:37] "GET /admin/shop/slider/add/ HTTP/1.1" 200 21477
-[12/Dec/2026 05:49:37] "GET /admin/jsi18n/ HTTP/1.1" 200 12738
-[12/Dec/2026 05:49:55] "GET / HTTP/1.1" 200 15174
-[12/Dec/2026 05:50:09] "GET /media/sliders/IMG_20261201_013739.jpg HTTP/1.1" 304 0
+[13/Dec/2026 09:59:02] "GET /admin/shop/advertiserledger/add/ HTTP/1.1" 200 27759
+[13/Dec/2026 09:59:02] "GET /admin/jsi18n/ HTTP/1.1" 200 12738
+[13/Dec/2026 10:00:00] "GET /static/admin/img/calendar-icons.svg HTTP/1.1" 200 1320
+[13/Dec/2026 10:01:00] "POST /admin/shop/advertiserledger/add/ HTTP/1.1" 302 0
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+[13/Dec/2026 10:01:00] "GET /admin/shop/advertiserledger/ HTTP/1.1" 200 30129
+[13/Dec/2026 10:01:00] "GET /admin/jsi18n/ HTTP/1.1" 200 12738
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+[13/Dec/2026 10:01:51] "POST /admin/shop/advertiserledger/ HTTP/1.1" 200 16128
+[13/Dec/2026 10:01:51] "GET /static/admin/js/cancel.js HTTP/1.1" 304 0
+[13/Dec/2026 10:02:02] "POST /admin/shop/advertiserledger/ HTTP/1.1" 302 0
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+[13/Dec/2026 10:02:02] "GET /admin/shop/advertiserledger/ HTTP/1.1" 200 26944
+[13/Dec/2026 10:02:02] "GET /admin/jsi18n/ HTTP/1.1" 200 12738
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+[13/Dec/2026 10:02:17] "GET /admin/auth/group/ HTTP/1.1" 200 16383
+[13/Dec/2026 10:02:17] "GET /admin/jsi18n/ HTTP/1.1" 200 12738
+[13/Dec/2026 10:02:38] "GET / HTTP/1.1" 200 16617
+[13/Dec/2026 10:02:41] "GET /ads/2/ HTTP/1.1" 200 1849
+[13/Dec/2026 10:02:51] "GET /admin/login/?next=/admin HTTP/1.1" 302 0
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+[13/Dec/2026 10:02:51] "GET /admin/ HTTP/1.1" 200 27252
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+[13/Dec/2026 10:03:00] "GET /admin/shop/adcategory/add/ HTTP/1.1" 200 18112
+[13/Dec/2026 10:03:00] "GET /admin/jsi18n/ HTTP/1.1" 200 12738
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+[13/Dec/2026 10:03:17] "GET /admin/shop/category/ HTTP/1.1" 200 20199
+[13/Dec/2026 10:03:17] "GET /admin/jsi18n/ HTTP/1.1" 200 12738
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+[13/Dec/2026 10:03:32] "GET /admin/shop/ad/ HTTP/1.1" 200 22948
+[13/Dec/2026 10:03:32] "GET /admin/jsi18n/ HTTP/1.1" 200 12738
+[13/Dec/2026 10:03:32] "GET /static/admin/img/icon-yes.svg HTTP/1.1" 304 0
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+[13/Dec/2026 10:03:58] "GET /admin/shop/ad/add/ HTTP/1.1" 200 33866
+[13/Dec/2026 10:03:58] "GET /admin/jsi18n/ HTTP/1.1" 200 12738
+[13/Dec/2026 10:05:32] "POST /admin/shop/ad/add/ HTTP/1.1" 302 0
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+[13/Dec/2026 10:05:32] "GET /admin/shop/ad/ HTTP/1.1" 200 24104
+[13/Dec/2026 10:05:32] "GET /admin/jsi18n/ HTTP/1.1" 200 12738
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+[13/Dec/2026 10:05:46] "GET /admin/shop/ad/?_facets=True HTTP/1.1" 200 23929
+[13/Dec/2026 10:05:46] "GET /admin/jsi18n/ HTTP/1.1" 200 12738
+[13/Dec/2026 10:06:13] "GET / HTTP/1.1" 200 17397
+[13/Dec/2026 10:06:14] "GET /media/ads/2026/12/13/Screenshot_%DB%B2%DB%B0%DB%B2%DB%B6-%DB%B1%DB%B2-%DB%B1%DB%B2-%DB%B1%DB%B2-%DB%B0%DB%B4-%DB%B1%DB%B7-%DB%B0%DB%B6%DB%B4_com.instagram.android.jpg HTTP/1.1" 304 0
+[13/Dec/2026 10:06:21] "GET /ads/3/ HTTP/1.1" 200 1849
+[13/Dec/2026 10:06:23] "GET /ads/3/ HTTP/1.1" 200 1849
+[13/Dec/2026 10:06:27] "GET /ads/1/ HTTP/1.1" 200 1849
+[13/Dec/2026 10:06:34] "GET /ads/ HTTP/1.1" 200 4354
+[13/Dec/2026 10:06:35] "GET /ads/ HTTP/1.1" 200 4354
+[13/Dec/2026 10:06:42] "GET / HTTP/1.1" 200 17397
+[13/Dec/2026 10:06:47] "GET / HTTP/1.1" 200 17397
+[13/Dec/2026 10:06:52] "GET /ads/ HTTP/1.1" 200 4354

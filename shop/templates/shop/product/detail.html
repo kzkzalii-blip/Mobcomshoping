@@ -18,7 +18,7 @@
                 <div class="col-md-6">
                     <h2 class="fw-bold text-dark mb-3">{{ product.name }}</h2>
                     <hr>
-                    <p class="fs-3 product-price mb-1">{{ product.price }} تومان</p>
+                    <p class="fs-3 product-price mb-1">{{ product.price|price_dots }} تومان</p>
                     <p class="text-muted fs-5 mb-4">{{ product.price|to_persian_words }} تومان</p>
                     
                     <p class="text-secondary" style="line-height: 1.8;">{{ product.description|linebreaks }}</p>

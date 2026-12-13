@@ -42,3 +42,16 @@ def to_persian_words(value):
         num //= 1000
         step += 1
     return ' و '.join(parts)
+
+
+@register.filter(name='price_dots')
+def price_dots(value):
+    try:
+        num = int(float(value))
+        formatted = f"{num:,}".replace(",", ".")
+        persian = '۰۱۲۳۴۵۶۷۸۹'
+        english = '0123456789'
+        trans = str.maketrans(english, persian)
+        return formatted.translate(trans)
+    except:
+        return value

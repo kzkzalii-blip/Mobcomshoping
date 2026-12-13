@@ -1,5 +1,6 @@
 from django.shortcuts import render, get_object_or_404
-from .models import Category, Product, OrderItem, Order, Slider
+from .models import AdvertiserLedger,  AdImage,  Category, Product, OrderItem, Order, Slider, Ad, AdCategory, AdAccessCode
+from django.utils import timezone
 from .forms import OrderCreateForm
 from .payment import send_payment_request, verify_payment
 from django.urls import reverse
@@ -33,7 +34,9 @@ def product_list(request, category_slug=None):
         products = products.filter(category=category)
 
     sliders = Slider.objects.filter(is_active=True)
+    ads_home = Ad.objects.filter(is_active=True, expires_at__gt=timezone.now())[:4]
     return render(request, 'shop/product/list.html', {
+        'ads_home': ads_home,
         'sliders': sliders,
         'category': category,
         'categories': categories,
@@ -126,3 +129,56 @@ def payment_callback(request):
         return render(request, 'shop/orders/payment_success.html', {'order': order, 'ref_id': ref_id_or_error})
     else:
         return render(request, 'shop/orders/payment_failed.html', {'error': f'خطا در تایید پرداخت: {ref_id_or_error}'})
+
+
+def ad_list(request):
+    ads = Ad.objects.filter(is_active=True, expires_at__gt=timezone.now())
+    return render(request, 'shop/ads/list.html', {'ads': ads})
+
+def ad_create(request):
+    if request.method == 'POST':
+        code_str = request.POST.get('access_code')
+        try:
+            advertiser = AdvertiserLedger.objects.get(access_code=code_str)
+            now = timezone.now()
+            
+            if now < advertiser.valid_from:
+                return render(request, 'shop/ads/create.html', {'error': 'این کد هنوز فعال نشده است.'})
+            if now > advertiser.expires_at:
+                return render(request, 'shop/ads/create.html', {'error': 'کد دسترسی منقضی شده است.'})
+            if advertiser.ads_limit > 0 and advertiser.ads_count >= advertiser.ads_limit:
+                return render(request, 'shop/ads/create.html', {'error': 'ظرفیت استفاده از این کد پر شده است.'})
+            
+            title = request.POST.get('title')
+            description = request.POST.get('description')
+            phone = request.POST.get('phone')
+            category_id = request.POST.get('category')
+            price = request.POST.get('price')
+            main_image = request.FILES.get('image')
+            gallery_images = request.FILES.getlist('gallery_images')
+            
+            category = AdCategory.objects.get(id=category_id)
+            ad = Ad.objects.create(
+                category=category, title=title, description=description,
+                phone=phone, price=price if price else None, image=main_image
+            )
+            
+            for img in gallery_images:
+                AdImage.objects.create(ad=ad, image=img)
+            
+            advertiser.ads_count += 1
+            advertiser.save()
+            return render(request, 'shop/ads/create.html', {'success': 'آگهی شما با موفقیت ثبت شد! (۳۰ روز اعتبار)'})
+        except AdvertiserLedger.DoesNotExist:
+            return render(request, 'shop/ads/create.html', {'error': 'کد دسترسی نامعتبر است.'})
+            
+    categories = AdCategory.objects.all()
+    return render(request, 'shop/ads/create.html', {'categories': categories})
+
+def ad_detail(request, ad_id):
+    ad = get_object_or_404(Ad, id=ad_id, expires_at__gt=timezone.now())
+    return render(request, 'shop/ads/detail.html', {'ad': ad})
+
+def ad_detail(request, ad_id):
+    ad = get_object_or_404(Ad, id=ad_id, expires_at__gt=timezone.now())
+    return render(request, 'shop/ads/detail.html', {'ad': ad})
