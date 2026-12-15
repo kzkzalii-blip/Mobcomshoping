@@ -23,9 +23,9 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 SECRET_KEY = 'django-insecure--o508$8tt*fx4+4e$(!6*dj_1b!krk_vp4mdduww72aca&-urp'
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = True
+DEBUG = False
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['127.0.0.1', 'localhost', 'haft4.ir', 'www.haft4.ir']
 
 
 # Application definition
@@ -184,3 +184,6 @@ JAZZMIN_UI_TWEAKS = {
         "success": "btn-success"
     }
 }
+
+
+CSRF_TRUSTED_ORIGINS = ['https://haft4.ir', 'https://www.haft4.ir']
