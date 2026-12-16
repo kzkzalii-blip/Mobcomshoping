@@ -38,3 +38,53 @@
 
 ---
 
+
+---
+
+<h1 style="color:white; font-size: 1.8em;">فصل ۴: سیستم پرداخت و سبد خرید (Payment & Cart)</h1>
+
+<ul>
+<li><b>A.</b> <a href="./shop/payment.py" style="color:lightblue; font-size:1.2em;">تنظیمات زرین‌پال (shop/payment.py)</a></li>
+<li><b>B.</b> <a href="./shop/forms.py" style="color:lightblue; font-size:1.2em;">فرم‌های ثبت سفارش (shop/forms.py)</a></li>
+<li><b>C.</b> <a href="./shop/cart.py" style="color:lightblue; font-size:1.2em;">سبد خرید (shop/cart.py)</a></li>
+</ul>
+
+---
+
+<h1 style="color:white; font-size: 1.8em;">فصل ۵: اعتبارسنجی و داده‌های کمکی (Validation & Data)</h1>
+
+<ul>
+<li><b>A.</b> <a href="./shop/validators.py" style="color:lightblue; font-size:1.2em;">کدهای اعتبارسنجی (shop/validators.py)</a></li>
+<li><b>B.</b> <a href="./shop/provinces_data.py" style="color:lightblue; font-size:1.2em;">داده‌های استان‌ها و شهرستان‌ها (shop/provinces_data.py)</a></li>
+</ul>
+
+
+---
+
+<h1 style="color:white; font-size: 1.8em;">فصل ۶: قالب‌ها و ظاهر سایت (Templates & UI)</h1>
+
+<ul>
+<li><b>A.</b> <a href="./shop/templates/shop/base.html" style="color:lightblue; font-size:1.2em;">قالب پایه (shop/templates/shop/base.html)</a></li>
+<li><b>B.</b> <a href="./shop/templates/shop/product/list.html" style="color:lightblue; font-size:1.2em;">صفحه اصلی محصولات (product/list.html)</a></li>
+<li><b>C.</b> <a href="./shop/templates/shop/product/detail.html" style="color:lightblue; font-size:1.2em;">جزئیات محصول (product/detail.html)</a></li>
+<li><b>D.</b> <a href="./shop/templates/shop/cart/detail.html" style="color:lightblue; font-size:1.2em;">سبد خرید (cart/detail.html)</a></li>
+<li><b>E.</b> <a href="./shop/templates/shop/orders/create.html" style="color:lightblue; font-size:1.2em;">فرم ثبت سفارش (orders/create.html)</a></li>
+<li><b>F.</b> <a href="./shop/templates/shop/orders/created.html" style="color:lightblue; font-size:1.2em;">صفحه تشکر (orders/created.html)</a></li>
+<li><b>G.</b> <a href="./shop/templates/shop/orders/payment_success.html" style="color:lightblue; font-size:1.2em;">پرداخت موفق (payment_success.html)</a></li>
+<li><b>H.</b> <a href="./shop/templates/shop/orders/payment_failed.html" style="color:lightblue; font-size:1.2em;">پرداخت ناموفق (payment_failed.html)</a></li>
+<li><b>I.</b> <a href="./shop/templates/shop/ads/list.html" style="color:lightblue; font-size:1.2em;">لیست تبلیغات (ads/list.html)</a></li>
+<li><b>J.</b> <a href="./shop/templates/shop/ads/create.html" style="color:lightblue; font-size:1.2em;">ثبت آگهی (ads/create.html)</a></li>
+<li><b>K.</b> <a href="./shop/templates/shop/ads/detail.html" style="color:lightblue; font-size:1.2em;">جزئیات آگهی (ads/detail.html)</a></li>
+<li><b>L.</b> <a href="./shop/static/shop/css/style.css" style="color:lightblue; font-size:1.2em;">استایل‌های سایت (style.css)</a></li>
+</ul>
+
+
+---
+
+<h1 style="color:white; font-size: 1.8em;">فصل ۷: ابزارها و فیلترها (Utilities)</h1>
+
+<ul>
+<li><b>A.</b> <a href="./shop/templatetags/persian_numbers.py" style="color:lightblue; font-size:1.2em;">فیلتر اعداد فارسی (shop/templatetags/persian_numbers.py)</a></li>
+<li><b>B.</b> <a href="./shop/templatetags/jalali_date.py" style="color:lightblue; font-size:1.2em;">فیلتر تاریخ شمسی (shop/templatetags/jalali_date.py)</a></li>
+</ul>
+
