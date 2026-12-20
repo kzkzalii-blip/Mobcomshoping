@@ -10,6 +10,7 @@
 <li><b>A.</b> <a href="./mobcomshoping/settings.py" style="color:lightblue; font-size:1.2em;">تنظیمات مرکزی جنگو (mobcomshoping/settings.py)</a></li>
 <li><b>B.</b> <a href="./mobcomshoping/urls.py" style="color:lightblue; font-size:1.2em;">مسیریابی آدرس‌ها (mobcomshoping/urls.py)</a></li>
 <li><b>C.</b> <a href="./manage.py" style="color:lightblue; font-size:1.2em;">اسکریپت مدیریت (manage.py)</a></li>
+<li><b>H.</b> <a href="./SHOP_ACTIVITIES.md" style="color:lightblue; font-size:1.2em;">فعالیت‌های فروشگاه (SHOP_ACTIVITIES.md)</a></li>
 </ul>
 
 ---
