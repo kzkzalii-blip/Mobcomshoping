@@ -13,7 +13,7 @@ def format_money(value):
 
 from django.utils.html import format_html
 from .templatetags.persian_numbers import to_persian_words
-from .models import Category, Product, Order, OrderItem, Slider, Ad, AdCategory, AdAccessCode, AdImage, AdvertiserLedger
+from .models import Category, Product, Order, OrderItem, Slider, Ad, AdCategory, AdAccessCode, AdImage, AdvertiserLedger, MusicTrack
 from django.utils import timezone
 from datetime import timedelta
 
@@ -79,11 +79,15 @@ class AdImageInline(admin.TabularInline):
     model = AdImage
     extra = 3
 
+class MusicTrackInline(admin.TabularInline):
+    model = MusicTrack
+    extra = 3
+
 @admin.register(Ad)
 class AdAdmin(admin.ModelAdmin):
     list_display = ['title', 'category', 'phone', 'is_active', 'created']
     list_filter = ['is_active', 'category']
-    inlines = [AdImageInline]
+    inlines = [AdImageInline, MusicTrackInline]
     actions = ['renew_30_days']
     
     @admin.action(description='تمدید ۳۰ روزه آگهی‌های انتخاب‌شده')

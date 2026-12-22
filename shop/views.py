@@ -1,5 +1,5 @@
 from django.shortcuts import render, get_object_or_404
-from .models import AdvertiserLedger,  AdImage,  Category, Product, OrderItem, Order, Slider, Ad, AdCategory, AdAccessCode
+from .models import MusicTrack,  AdvertiserLedger,  AdImage,  Category, Product, OrderItem, Order, Slider, Ad, AdCategory, AdAccessCode
 from django.utils import timezone
 from .forms import OrderCreateForm
 from .payment import send_payment_request, verify_payment
@@ -132,23 +132,33 @@ def payment_callback(request):
 
 
 def ad_list(request):
+    from django.db.models import Q
     ads = Ad.objects.filter(is_active=True, expires_at__gt=timezone.now())
-    return render(request, 'shop/ads/list.html', {'ads': ads})
+    cat_slug = request.GET.get('cat')
+    current_cat = None
+    if cat_slug == 'music':
+        ads = ads.filter(Q(is_music=True) | Q(category__slug='music'))
+        current_cat = 'music'
+    elif cat_slug:
+        current_cat = cat_slug
+        ads = ads.filter(category__slug=cat_slug)
+    categories = AdCategory.objects.all()
+    return render(request, 'shop/ads/list.html', {
+        'ads': ads, 'categories': categories, 'current_cat': current_cat,
+    })
 
 def ad_create(request):
     if request.method == 'POST':
         code_str = request.POST.get('access_code')
         try:
-            advertiser = AdvertiserLedger.objects.get(access_code=code_str)
+            advertiser = AdvertiserLedger.objects.get(access_code__code=code_str)
             now = timezone.now()
-            
             if now < advertiser.valid_from:
                 return render(request, 'shop/ads/create.html', {'error': 'این کد هنوز فعال نشده است.'})
             if now > advertiser.expires_at:
                 return render(request, 'shop/ads/create.html', {'error': 'کد دسترسی منقضی شده است.'})
             if advertiser.ads_limit > 0 and advertiser.ads_count >= advertiser.ads_limit:
                 return render(request, 'shop/ads/create.html', {'error': 'ظرفیت استفاده از این کد پر شده است.'})
-            
             title = request.POST.get('title')
             description = request.POST.get('description')
             phone = request.POST.get('phone')
@@ -156,22 +166,31 @@ def ad_create(request):
             price = request.POST.get('price')
             main_image = request.FILES.get('image')
             gallery_images = request.FILES.getlist('gallery_images')
-            
+            is_music = request.POST.get('is_music') == 'on'
+            ad_link = request.POST.get('link', '').strip() or None
             category = AdCategory.objects.get(id=category_id)
             ad = Ad.objects.create(
                 category=category, title=title, description=description,
-                phone=phone, price=price if price else None, image=main_image
+                phone=phone, price=price if price else None, image=main_image,
+                is_music=is_music, link=ad_link
             )
-            
             for img in gallery_images:
                 AdImage.objects.create(ad=ad, image=img)
-            
+            if is_music:
+                for i in range(1, 4):
+                    audio = request.FILES.get(f'audio_{i}')
+                    cover = request.FILES.get(f'cover_{i}')
+                    mtitle = request.POST.get(f'music_title_{i}', '').strip()
+                    if audio and audio.size <= 10 * 1024 * 1024:
+                        MusicTrack.objects.create(
+                            ad=ad, title=mtitle or f'آهنگ {i}',
+                            audio_file=audio, cover_image=cover, order=i
+                        )
             advertiser.ads_count += 1
             advertiser.save()
             return render(request, 'shop/ads/create.html', {'success': 'آگهی شما با موفقیت ثبت شد! (۳۰ روز اعتبار)'})
         except AdvertiserLedger.DoesNotExist:
             return render(request, 'shop/ads/create.html', {'error': 'کد دسترسی نامعتبر است.'})
-            
     categories = AdCategory.objects.all()
     return render(request, 'shop/ads/create.html', {'categories': categories})
 
@@ -182,3 +201,8 @@ def ad_detail(request, ad_id):
 def ad_detail(request, ad_id):
     ad = get_object_or_404(Ad, id=ad_id, expires_at__gt=timezone.now())
     return render(request, 'shop/ads/detail.html', {'ad': ad})
+
+
+def music_gallery(request):
+    music_ads = Ad.objects.filter(is_active=True, is_music=True, expires_at__gt=timezone.now())
+    return render(request, 'shop/ads/list.html', {'ads': music_ads, 'is_music_page': True})

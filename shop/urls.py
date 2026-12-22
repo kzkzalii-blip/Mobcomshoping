@@ -6,6 +6,7 @@ app_name = 'shop'
 urlpatterns = [
     # مسیرهای تبلیغات
     path('ads/', views.ad_list, name='ad_list'),
+    path('music/', views.music_gallery, name='music_gallery'),
     path('ads/create/', views.ad_create, name='ad_create'),
     path('ads/<int:ad_id>/', views.ad_detail, name='ad_detail'),
     

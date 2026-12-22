@@ -155,6 +155,8 @@ class Ad(models.Model):
     phone = models.CharField(max_length=11, verbose_name="شماره تماس")
     created = models.DateTimeField(auto_now_add=True, verbose_name="تاریخ ثبت")
     is_active = models.BooleanField(default=True, verbose_name="نمایش داده شود")
+    link = models.URLField(blank=True, null=True, verbose_name="لینک (اختیاری)")
+    is_music = models.BooleanField(default=False, verbose_name="آگهی موزیک")
     expires_at = models.DateTimeField(default=default_expiry, verbose_name="تاریخ انقضا (۳۰ روز)")
     renewed_at = models.DateTimeField(null=True, blank=True, verbose_name="آخرین تمدید")
 
@@ -212,3 +214,19 @@ class AdvertiserLedger(models.Model):
 
     def __str__(self):
         return f"{self.first_name} {self.last_name} - {self.amount_paid} تومان"
+
+
+class MusicTrack(models.Model):
+    ad = models.ForeignKey(Ad, related_name='music_tracks', on_delete=models.CASCADE, verbose_name="آگهی")
+    title = models.CharField(max_length=200, verbose_name="عنوان آهنگ")
+    audio_file = models.FileField(upload_to='music/audio/%Y/%m/', verbose_name="فایل صوتی")
+    cover_image = models.ImageField(upload_to='music/covers/%Y/%m/', blank=True, null=True, verbose_name="کاور آهنگ")
+    order = models.PositiveIntegerField(default=0, verbose_name="ترتیب")
+
+    class Meta:
+        verbose_name = "آهنگ"
+        verbose_name_plural = "آهنگ‌ها"
+        ordering = ['order']
+
+    def __str__(self):
+        return self.title
