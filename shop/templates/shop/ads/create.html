@@ -7,28 +7,55 @@
             <div class="card-body p-4">
                 <h3 class="fw-bold mb-4">ثبت آگهی جدید</h3>
                 <div class="alert alert-warning text-center fw-bold mb-4" style="border-radius: 12px; font-size: 1.05rem;">
-    📞 جهت ثبت دستی تبلیغات رایگان خود و اطلاعات بیشتر با شماره زیر تماس بگیرید:<br>
-    <a href="tel:09215277673" style="font-size: 1.4rem; color: #d63384; font-weight: 900; text-decoration: none; direction: ltr; display: inline-block;">۰۹۲۱۵۲۷۶۷۳</a>
-</div>
-
+                    📞 جهت ثبت دستی تبلیغات رایگان خود و اطلاعات بیشتر با شماره زیر تماس بگیرید:<br>
+                    <a href="tel:09215277673" style="font-size: 1.4rem; color: #d63384; font-weight: 900; text-decoration: none; direction: ltr; display: inline-block;">۰۹۲۱۵۲۷۶۷۳</a>
+                </div>
                 {% if error %}<div class="alert alert-danger">{{ error }}</div>{% endif %}
                 {% if success %}<div class="alert alert-success">{{ success }}</div>{% endif %}
                 <form method="post" enctype="multipart/form-data">
                     {% csrf_token %}
                     <div class="mb-3"><label class="form-label">کد دسترسی:</label><input type="text" name="access_code" class="form-control" required></div>
-                    <div class="mb-3"><label class="form-label">دسته‌بندی:</label><select name="category" class="form-select" required>{% for cat in categories %}<option value="{{ cat.id }}">{{ cat.name }}</option>{% endfor %}</select></div>
+                    <div class="mb-3"><label class="form-label">دسته‌بندی:</label><select name="category" id="categorySelect" class="form-select" required>{% for cat in categories %}<option value="{{ cat.id }}" {% if cat.slug == "music" %}data-music="1"{% endif %}>{{ cat.name }}</option>{% endfor %}</select></div>
                     <div class="mb-3"><label class="form-label">عنوان:</label><input type="text" name="title" class="form-control" required></div>
                     <div class="mb-3"><label class="form-label">توضیحات:</label><textarea name="description" class="form-control" rows="4" required></textarea></div>
                     <div class="row">
-                        <div class="col-md-6 mb-3"><label class="form-label">قیمت:</label><input type="number" name="price" class="form-control"></div>
+                        <div class="col-md-6 mb-3"><label class="form-label">قیمت (اختیاری):</label><input type="number" name="price" class="form-control"></div>
                         <div class="col-md-6 mb-3"><label class="form-label">شماره تماس:</label><input type="text" name="phone" class="form-control" required></div>
                     </div>
-                    <div class="mb-3"><label class="form-label">عکس اصلی:</label><input type="file" name="image" class="form-control" accept="image/*"></div>
-                    <div class="mb-4"><label class="form-label">گالری عکس (چند عکس):</label><input type="file" name="gallery_images" class="form-control" accept="image/*" multiple></div>
+                    <div class="mb-3"><label class="form-label">لینک (اختیاری):</label><input type="url" name="link" class="form-control" placeholder="https://..."></div>
+
+                    <!-- بخش آگهی معمولی -->
+                    <div id="normalSection">
+                        <div class="mb-3"><label class="form-label">عکس اصلی:</label><input type="file" name="image" class="form-control" accept="image/*"></div>
+                        <div class="mb-3"><label class="form-label">گالری عکس (چند عکس):</label><input type="file" name="gallery_images" class="form-control" accept="image/*" multiple></div>
+                    </div>
+
+                    <!-- بخش آگهی موزیک -->
+                    <div id="musicSection" style="display:none; border: 2px dashed #d63384; border-radius: 12px; padding: 15px; margin-bottom: 15px;">
+                        <h6 class="text-center mb-3">🎵 آهنگ‌ها (هر کدام حداکثر ۵ مگابایت)</h6>
+                        <div class="mb-3"><label class="form-label">آپلود موزیک اول با ظرفیت ۵ مگابایت:</label><input type="file" name="audio_1" accept="audio/mpeg" class="form-control"></div>
+                        <div class="mb-3"><label class="form-label">آپلود موزیک دوم با ظرفیت ۵ مگابایت:</label><input type="file" name="audio_2" accept="audio/mpeg" class="form-control"></div>
+                        <div class="mb-3"><label class="form-label">آپلود موزیک سوم با ظرفیت ۵ مگابایت:</label><input type="file" name="audio_3" accept="audio/mpeg" class="form-control"></div>
+                        <div class="mb-3"><label class="form-label">آپلود کاور موزیک:</label><input type="file" name="image" class="form-control" accept="image/*"></div>
+                    </div>
+
                     <button type="submit" class="btn btn-primary-custom w-100 btn-lg">ثبت آگهی</button>
                 </form>
             </div>
         </div>
     </div>
 </div>
+<script>
+(function() {
+    var sel = document.getElementById('categorySelect');
+    function toggle() {
+        var opt = sel.options[sel.selectedIndex];
+        var isMusic = opt && opt.getAttribute('data-music') === '1';
+        document.getElementById('musicSection').style.display = isMusic ? 'block' : 'none';
+        document.getElementById('normalSection').style.display = isMusic ? 'none' : 'block';
+    }
+    sel.addEventListener('change', toggle);
+    toggle();
+})();
+</script>
 {% endblock %}

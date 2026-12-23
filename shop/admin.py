@@ -86,10 +86,15 @@ class MusicTrackInline(admin.TabularInline):
 @admin.register(Ad)
 class AdAdmin(admin.ModelAdmin):
     list_display = ['title', 'category', 'phone', 'is_active', 'created']
-    list_filter = ['is_active', 'category']
+    list_filter = ['is_active', 'is_music', 'category']
     inlines = [AdImageInline, MusicTrackInline]
-    actions = ['renew_30_days']
+    actions = ['renew_30_days', 'approve_ads']
     
+    @admin.action(description='✅ تایید آگهی‌های انتخاب‌شده (فعال‌سازی)')
+    def approve_ads(self, request, queryset):
+        queryset.update(is_active=True)
+        self.message_user(request, f'{queryset.count()} آگهی با موفقیت تایید و فعال شد.')
+
     @admin.action(description='تمدید ۳۰ روزه آگهی‌های انتخاب‌شده')
     def renew_30_days(self, request, queryset):
         for ad in queryset:

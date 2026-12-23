@@ -166,29 +166,29 @@ def ad_create(request):
             price = request.POST.get('price')
             main_image = request.FILES.get('image')
             gallery_images = request.FILES.getlist('gallery_images')
-            is_music = request.POST.get('is_music') == 'on'
             ad_link = request.POST.get('link', '').strip() or None
             category = AdCategory.objects.get(id=category_id)
+            is_music = (category.slug == 'music')
             ad = Ad.objects.create(
                 category=category, title=title, description=description,
                 phone=phone, price=price if price else None, image=main_image,
-                is_music=is_music, link=ad_link
+                is_music=is_music, link=ad_link,
+                is_active=False
             )
             for img in gallery_images:
                 AdImage.objects.create(ad=ad, image=img)
             if is_music:
                 for i in range(1, 4):
                     audio = request.FILES.get(f'audio_{i}')
-                    cover = request.FILES.get(f'cover_{i}')
                     mtitle = request.POST.get(f'music_title_{i}', '').strip()
-                    if audio and audio.size <= 10 * 1024 * 1024:
+                    if audio and audio.size <= 5 * 1024 * 1024:
                         MusicTrack.objects.create(
                             ad=ad, title=mtitle or f'آهنگ {i}',
-                            audio_file=audio, cover_image=cover, order=i
+                            audio_file=audio, order=i
                         )
             advertiser.ads_count += 1
             advertiser.save()
-            return render(request, 'shop/ads/create.html', {'success': 'آگهی شما با موفقیت ثبت شد! (۳۰ روز اعتبار)'})
+            return render(request, 'shop/ads/create.html', {'success': 'آگهی شما ثبت شد و پس از تایید مدیریت (حداکثر تا ۳ ساعت) روی سایت فعال می‌شود.'})
         except AdvertiserLedger.DoesNotExist:
             return render(request, 'shop/ads/create.html', {'error': 'کد دسترسی نامعتبر است.'})
     categories = AdCategory.objects.all()
