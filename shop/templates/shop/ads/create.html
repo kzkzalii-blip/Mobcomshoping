@@ -1,6 +1,12 @@
 {% extends "shop/base.html" %}
 {% block title %}ثبت آگهی جدید{% endblock %}
 {% block content %}
+<style>
+#musicSection { display: none; }
+form:has(#categorySelect option[data-music="1"]:checked) #musicSection { display: block !important; }
+form:has(#categorySelect option[data-music="1"]:checked) #normalSection { display: none !important; }
+</style>
+
 <div class="row justify-content-center">
     <div class="col-md-8">
         <div class="card shadow-sm rounded-4">
@@ -15,7 +21,7 @@
                 <form method="post" enctype="multipart/form-data">
                     {% csrf_token %}
                     <div class="mb-3"><label class="form-label">کد دسترسی:</label><input type="text" name="access_code" class="form-control" required></div>
-                    <div class="mb-3"><label class="form-label">دسته‌بندی:</label><select name="category" id="categorySelect" class="form-select" required>{% for cat in categories %}<option value="{{ cat.id }}" {% if cat.slug == "music" %}data-music="1"{% endif %}>{{ cat.name }}</option>{% endfor %}</select></div>
+                    <div class="mb-3"><label class="form-label">دسته‌بندی:</label><select name="category" id="categorySelect" class="form-select" required onchange="kooroshToggle(this)">{% for cat in categories %}<option value="{{ cat.id }}" {% if cat.slug == "music" %}data-music="1"{% endif %}>{{ cat.name }}</option>{% endfor %}</select></div>
                     <div class="mb-3"><label class="form-label">عنوان:</label><input type="text" name="title" class="form-control" required></div>
                     <div class="mb-3"><label class="form-label">توضیحات:</label><textarea name="description" class="form-control" rows="4" required></textarea></div>
                     <div class="row">
@@ -31,7 +37,7 @@
                     </div>
 
                     <!-- بخش آگهی موزیک -->
-                    <div id="musicSection" style="display:none; border: 2px dashed #d63384; border-radius: 12px; padding: 15px; margin-bottom: 15px;">
+                    <div id="musicSection" style="border: 2px dashed #d63384; border-radius: 12px; padding: 15px; margin-bottom: 15px;">
                         <h6 class="text-center mb-3">🎵 آهنگ‌ها (هر کدام حداکثر ۵ مگابایت)</h6>
                         <div class="mb-3"><label class="form-label">آپلود موزیک اول با ظرفیت ۵ مگابایت:</label><input type="file" name="audio_1" accept="audio/mpeg" class="form-control"></div>
                         <div class="mb-3"><label class="form-label">آپلود موزیک دوم با ظرفیت ۵ مگابایت:</label><input type="file" name="audio_2" accept="audio/mpeg" class="form-control"></div>
@@ -46,16 +52,13 @@
     </div>
 </div>
 <script>
-(function() {
-    var sel = document.getElementById('categorySelect');
-    function toggle() {
-        var opt = sel.options[sel.selectedIndex];
-        var isMusic = opt && opt.getAttribute('data-music') === '1';
-        document.getElementById('musicSection').style.display = isMusic ? 'block' : 'none';
-        document.getElementById('normalSection').style.display = isMusic ? 'none' : 'block';
-    }
-    sel.addEventListener('change', toggle);
-    toggle();
-})();
+function kooroshToggle(sel) {
+    var opt = sel.options[sel.selectedIndex];
+    var isMusic = opt && opt.getAttribute('data-music') === '1';
+    var m = document.getElementById('musicSection');
+    var n = document.getElementById('normalSection');
+    if (m) m.style.display = isMusic ? 'block' : 'none';
+    if (n) n.style.display = isMusic ? 'none' : 'block';
+}
 </script>
 {% endblock %}
