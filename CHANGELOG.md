@@ -1,3 +1,43 @@
+
+
+## 2026-12-27
+
+### Security improvements (S01-S05)
+- S01: DEBUG=False in settings.py
+- S02: SECRET_KEY moved to .env (python-decouple installed, new strong key)
+- S03: ALLOWED_HOSTS configured (haft4.ir, 127.0.0.1)
+- S04: CSRF_TRUSTED_ORIGINS configured for HTTPS
+- S05: check --deploy executed (W009 fixed, 4 HTTPS warnings pending until domain)
+
+### Shop features
+- Automated tests: 20 tests (models, validators, filters, views) - all passing
+- Music gallery (MusicTrack model, MP3 upload, HTML5 player, download button)
+- Music filter link in ads page
+- Contact text in ads pages
+- Admin approval workflow (is_active=False for new ads, "Approve" action)
+- Shop watchdog script (cron every 5 minutes)
+
+### Files added
+- shop/watchdog_shop.sh
+- shop/tests.py
+- .env (not in git)
+- 7 README chapters (chapters 4-7 added)
+
+### Files modified
+- shop/models.py (MusicTrack, Ad.is_music, Ad.link)
+- shop/admin.py (MusicTrackInline, AdImageInline, approve_ads action)
+- shop/views.py (music_gallery view, is_active=False on new ads)
+- shop/urls.py (music_gallery route)
+- shop/templates/shop/ads/create.html (music section, 5MB limit)
+- shop/templates/shop/ads/list.html (filter bar)
+- shop/templates/shop/ads/detail.html (music player)
+- shop/templates/shop/product/list.html (tutorial box)
+- mobcomshoping/settings.py (decouple, new SECRET_KEY location)
+- .gitignore (.env added)
+
+### Backups
+- backup/LAST_HEALTHY_BACKUP.tar.gz (reference version, 53KB)
+
 # دفترچه تغییرات پروژه فروشگاه
 
 ## 2026-12-17
