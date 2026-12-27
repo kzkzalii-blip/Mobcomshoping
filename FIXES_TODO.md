@@ -68,7 +68,7 @@
 - **چی:** باید مطمئن شویم `SecurityMiddleware` و `CsrfViewMiddleware` در `MIDDLEWARE` فعال هستند.
 - **راه‌حل:** بررسی و افزودن در صورت نبودن.
 - **اولویت:** 🟧 مهم
-- **وضعیت:** 🔴 شروع نشده
+- **وضعیت:** ✅ انجام شد (۲۸ دسامبر ۲۰۲۶ - هر ۷ میان‌افزار پیش‌فرض جنگو فعال هستند: SecurityMiddleware، CsrfViewMiddleware، SessionMiddleware، CommonMiddleware، AuthenticationMiddleware، MessageMiddleware، XFrameOptionsMiddleware)
 
 ### S07. به‌روزرسانی پکیج‌های پایتون
 - **چی:** برخی پکیج‌ها ممکن است نسخه قدیمی و آسیب‌پذیر داشته باشند.
