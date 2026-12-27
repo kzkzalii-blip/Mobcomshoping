@@ -1,3 +1,12 @@
+## 2026-12-28 (Part 3)
+
+
+### 2026-12-28 — S08 completed (admin URL changed)
+- Admin URL changed from `/admin/` to `/panel-koorosh/`
+- Verified: old URL `/admin/` returns 404
+- Verified: new URL `/panel-koorosh/` returns 302 (redirect to login)
+- 20 tests passed
+
 ## 2026-12-28 (Part 2)
 
 
