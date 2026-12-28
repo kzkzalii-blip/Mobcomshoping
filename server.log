@@ -1,53 +1,30 @@
 nohup: ignoring input
-[25/Dec/2026 01:13:14] "GET /favicon.ico HTTP/1.1" 404 179
-[25/Dec/2026 02:06:38] "GET /favicon.ico HTTP/1.1" 404 179
-[25/Dec/2026 02:06:43] "GET /ads/?cat=ml HTTP/1.1" 200 4886
-[25/Dec/2026 02:06:43] "GET /media/ads/2026/12/13/Screenshot_%DB%B2%DB%B0%DB%B2%DB%B6-%DB%B1%DB%B2-%DB%B0%DB%B3-%DB%B0%DB%B4-%DB%B4%DB%B8-%DB%B1%DB%B4-%DB%B0%DB%B0%DB%B8_ir.divar.jpg HTTP/1.1" 404 179
-[25/Dec/2026 02:06:45] "GET /ads/create/ HTTP/1.1" 200 7191
-[25/Dec/2026 02:06:53] "GET / HTTP/1.1" 200 18607
-[25/Dec/2026 02:06:53] "GET /media/ads/2026/12/13/Screenshot_%DB%B2%DB%B0%DB%B2%DB%B6-%DB%B1%DB%B2-%DB%B1%DB%B2-%DB%B1%DB%B2-%DB%B0%DB%B4-%DB%B1%DB%B7-%DB%B0%DB%B6%DB%B4_com.instagram.android.jpg HTTP/1.1" 404 179
-[25/Dec/2026 02:06:53] "GET /media/ads/2026/12/13/Screenshot_%DB%B2%DB%B0%DB%B2%DB%B6-%DB%B1%DB%B2-%DB%B0%DB%B3-%DB%B0%DB%B4-%DB%B4%DB%B8-%DB%B1%DB%B4-%DB%B0%DB%B0%DB%B8_ir.divar.jpg HTTP/1.1" 404 179
-[25/Dec/2026 02:06:53] "GET /media/sliders/IMG_20261209_021618.jpg HTTP/1.1" 404 179
-[25/Dec/2026 02:06:53] "GET /media/products/2026/12/10/Screenshot_%DB%B2%DB%B0%DB%B2%DB%B6-%DB%B1%DB%B2-%DB%B0%DB%B6-%DB%B1%DB%B6-%DB%B0%DB%B0-%DB%B2%DB%B2-%DB%B2%DB%B6%DB%B8_ir.nasim.jpg HTTP/1.1" 404 179
-[25/Dec/2026 02:06:53] "GET /media/products/2026/12/12/IMG_20261201_235632.jpg HTTP/1.1" 404 179
-[25/Dec/2026 02:06:53] "GET /media/products/2026/12/12/IMG_20261207_235311.jpg HTTP/1.1" 404 179
-[25/Dec/2026 02:06:53] "GET /media/products/2026/12/12/IMG_20261207_234206.jpg HTTP/1.1" 404 179
-[25/Dec/2026 02:06:53] "GET /media/products/2026/12/12/IMG_20261208_002233.jpg HTTP/1.1" 404 179
-[25/Dec/2026 02:06:53] "GET /media/products/2026/12/10/Screenshot_%DB%B2%DB%B0%DB%B2%DB%B6-%DB%B1%DB%B2-%DB%B0%DB%B9-%DB%B0%DB%B3-%DB%B3%DB%B1-%DB%B2%DB%B0-%DB%B1%DB%B3%DB%B7_com.instagram.android.jpg HTTP/1.1" 404 179
-[25/Dec/2026 02:06:55] "GET /media/sliders/Screenshot_%DB%B2%DB%B0%DB%B2%DB%B6-%DB%B1%DB%B2-%DB%B0%DB%B4-%DB%B2%DB%B0-%DB%B1%DB%B9-%DB%B2%DB%B0-%DB%B0%DB%B2%DB%B6_com.instagram.android.jpg HTTP/1.1" 404 179
-[25/Dec/2026 02:06:56] "GET /media/sliders/Screenshot_%DB%B2%DB%B0%DB%B2%DB%B6-%DB%B1%DB%B2-%DB%B0%DB%B9-%DB%B1%DB%B7-%DB%B5%DB%B5-%DB%B5%DB%B3-%DB%B2%DB%B0%DB%B1_ir.basalam.app.jpg HTTP/1.1" 404 179
-[25/Dec/2026 02:06:57] "GET /media/sliders/IMG_20261207_204035.jpg HTTP/1.1" 404 179
-[25/Dec/2026 02:07:03] "GET /media/sliders/IMG_20261201_013739.jpg HTTP/1.1" 404 179
-[25/Dec/2026 02:07:06] "GET / HTTP/1.1" 200 18607
-[25/Dec/2026 02:07:06] "GET /media/ads/2026/12/13/Screenshot_%DB%B2%DB%B0%DB%B2%DB%B6-%DB%B1%DB%B2-%DB%B0%DB%B3-%DB%B0%DB%B4-%DB%B4%DB%B8-%DB%B1%DB%B4-%DB%B0%DB%B0%DB%B8_ir.divar.jpg HTTP/1.1" 404 179
-[25/Dec/2026 02:07:06] "GET /media/ads/2026/12/13/Screenshot_%DB%B2%DB%B0%DB%B2%DB%B6-%DB%B1%DB%B2-%DB%B1%DB%B2-%DB%B1%DB%B2-%DB%B0%DB%B4-%DB%B1%DB%B7-%DB%B0%DB%B6%DB%B4_com.instagram.android.jpg HTTP/1.1" 404 179
-[25/Dec/2026 02:07:06] "GET /media/products/2026/12/10/Screenshot_%DB%B2%DB%B0%DB%B2%DB%B6-%DB%B1%DB%B2-%DB%B0%DB%B9-%DB%B0%DB%B3-%DB%B3%DB%B1-%DB%B2%DB%B0-%DB%B1%DB%B3%DB%B7_com.instagram.android.jpg HTTP/1.1" 404 179
-[25/Dec/2026 02:07:06] "GET /media/products/2026/12/10/Screenshot_%DB%B2%DB%B0%DB%B2%DB%B6-%DB%B1%DB%B2-%DB%B0%DB%B6-%DB%B1%DB%B6-%DB%B0%DB%B0-%DB%B2%DB%B2-%DB%B2%DB%B6%DB%B8_ir.nasim.jpg HTTP/1.1" 404 179
-[25/Dec/2026 02:07:06] "GET /media/sliders/IMG_20261209_021618.jpg HTTP/1.1" 404 179
-[25/Dec/2026 02:07:06] "GET /media/products/2026/12/12/IMG_20261207_235311.jpg HTTP/1.1" 404 179
-[25/Dec/2026 02:07:06] "GET /media/products/2026/12/12/IMG_20261201_235632.jpg HTTP/1.1" 404 179
-[25/Dec/2026 02:07:06] "GET /media/products/2026/12/12/IMG_20261207_234206.jpg HTTP/1.1" 404 179
-[25/Dec/2026 02:07:06] "GET /media/products/2026/12/12/IMG_20261208_002233.jpg HTTP/1.1" 404 179
-[25/Dec/2026 02:07:10] "GET /media/sliders/Screenshot_%DB%B2%DB%B0%DB%B2%DB%B6-%DB%B1%DB%B2-%DB%B0%DB%B4-%DB%B2%DB%B0-%DB%B1%DB%B9-%DB%B2%DB%B0-%DB%B0%DB%B2%DB%B6_com.instagram.android.jpg HTTP/1.1" 404 179
-[25/Dec/2026 02:07:12] "GET /media/sliders/Screenshot_%DB%B2%DB%B0%DB%B2%DB%B6-%DB%B1%DB%B2-%DB%B0%DB%B9-%DB%B1%DB%B7-%DB%B5%DB%B5-%DB%B5%DB%B3-%DB%B2%DB%B0%DB%B1_ir.basalam.app.jpg HTTP/1.1" 404 179
-[25/Dec/2026 02:07:16] "GET /media/sliders/IMG_20261207_204035.jpg HTTP/1.1" 404 179
-[25/Dec/2026 02:07:19] "GET /media/sliders/IMG_20261201_013739.jpg HTTP/1.1" 404 179
-[25/Dec/2026 02:07:46] "GET /2/rntr-smson/ HTTP/1.1" 200 4619
-[25/Dec/2026 02:07:46] "GET /media/products/2026/12/10/Screenshot_%DB%B2%DB%B0%DB%B2%DB%B6-%DB%B1%DB%B2-%DB%B0%DB%B9-%DB%B0%DB%B3-%DB%B3%DB%B1-%DB%B2%DB%B0-%DB%B1%DB%B3%DB%B7_com.instagram.android.jpg HTTP/1.1" 404 179
-[25/Dec/2026 02:08:22] "GET /ads/?cat=music HTTP/1.1" 200 3518
-[25/Dec/2026 02:08:24] "GET /ads/create/ HTTP/1.1" 200 7191
-[27/Dec/2026 16:03:24] "GET / HTTP/1.1" 200 18607
-[27/Dec/2026 16:03:24] "GET /media/ads/2026/12/13/Screenshot_%DB%B2%DB%B0%DB%B2%DB%B6-%DB%B1%DB%B2-%DB%B1%DB%B2-%DB%B1%DB%B2-%DB%B0%DB%B4-%DB%B1%DB%B7-%DB%B0%DB%B6%DB%B4_com.instagram.android.jpg HTTP/1.1" 404 179
-[27/Dec/2026 16:03:24] "GET /media/ads/2026/12/13/Screenshot_%DB%B2%DB%B0%DB%B2%DB%B6-%DB%B1%DB%B2-%DB%B0%DB%B3-%DB%B0%DB%B4-%DB%B4%DB%B8-%DB%B1%DB%B4-%DB%B0%DB%B0%DB%B8_ir.divar.jpg HTTP/1.1" 404 179
-[27/Dec/2026 16:03:24] "GET /static/shop/css/style.css HTTP/1.1" 304 0
-[27/Dec/2026 16:03:24] "GET /media/products/2026/12/12/IMG_20261208_002233.jpg HTTP/1.1" 404 179
-[27/Dec/2026 16:03:24] "GET /media/products/2026/12/12/IMG_20261207_234206.jpg HTTP/1.1" 404 179
-[27/Dec/2026 16:03:24] "GET /media/products/2026/12/10/Screenshot_%DB%B2%DB%B0%DB%B2%DB%B6-%DB%B1%DB%B2-%DB%B0%DB%B6-%DB%B1%DB%B6-%DB%B0%DB%B0-%DB%B2%DB%B2-%DB%B2%DB%B6%DB%B8_ir.nasim.jpg HTTP/1.1" 404 179
-[27/Dec/2026 16:03:24] "GET /media/products/2026/12/12/IMG_20261207_235311.jpg HTTP/1.1" 404 179
-[27/Dec/2026 16:03:24] "GET /media/products/2026/12/12/IMG_20261201_235632.jpg HTTP/1.1" 404 179
-[27/Dec/2026 16:03:24] "GET /media/products/2026/12/10/Screenshot_%DB%B2%DB%B0%DB%B2%DB%B6-%DB%B1%DB%B2-%DB%B0%DB%B9-%DB%B0%DB%B3-%DB%B3%DB%B1-%DB%B2%DB%B0-%DB%B1%DB%B3%DB%B7_com.instagram.android.jpg HTTP/1.1" 404 179
-[27/Dec/2026 16:03:24] "GET /media/sliders/IMG_20261209_021618.jpg HTTP/1.1" 404 179
-[27/Dec/2026 16:03:24] "GET /favicon.ico HTTP/1.1" 404 179
-[27/Dec/2026 16:03:28] "GET /media/sliders/Screenshot_%DB%B2%DB%B0%DB%B2%DB%B6-%DB%B1%DB%B2-%DB%B0%DB%B4-%DB%B2%DB%B0-%DB%B1%DB%B9-%DB%B2%DB%B0-%DB%B0%DB%B2%DB%B6_com.instagram.android.jpg HTTP/1.1" 404 179
-[27/Dec/2026 16:03:30] "GET /media/sliders/Screenshot_%DB%B2%DB%B0%DB%B2%DB%B6-%DB%B1%DB%B2-%DB%B0%DB%B9-%DB%B1%DB%B7-%DB%B5%DB%B5-%DB%B5%DB%B3-%DB%B2%DB%B0%DB%B1_ir.basalam.app.jpg HTTP/1.1" 404 179
-[27/Dec/2026 16:03:34] "GET /media/sliders/IMG_20261207_204035.jpg HTTP/1.1" 404 179
+System check identified some issues:
+
+WARNINGS:
+?: (jazzmin.W005) JAZZMIN_UI_TWEAKS uses AdminLTE 3 tweaks (accent, navbar, sidebar, brand_colour), which are translated for now.
+	HINT: Turn on show_ui_builder and copy its 'Show code' into your settings. See the upgrading docs.
+
+System check identified 1 issue (0 silenced).
+[28/Dec/2026 00:54:09] "GET /admin/ HTTP/1.1" 404 179
+[28/Dec/2026 00:54:09] "GET /panel-koorosh/ HTTP/1.1" 302 0
+[28/Dec/2026 00:55:20] "GET /admin/ HTTP/1.1" 404 179
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+[28/Dec/2026 00:56:32] "GET /panel-koorosh/ HTTP/1.1" 200 27660
+[28/Dec/2026 00:56:32] "GET /static/vendor/bootswatch/darkly/bootstrap.rtl.min.css HTTP/1.1" 304 0
+[28/Dec/2026 00:56:32] "GET /static/jazzmin/js/colour-mode.js HTTP/1.1" 304 0
+[28/Dec/2026 00:56:32] "GET /static/vendor/adminlte/css/adminlte-select2.rtl.min.css HTTP/1.1" 304 0
+[28/Dec/2026 00:56:32] "GET /static/vendor/flatpickr/flatpickr.min.css HTTP/1.1" 304 0
+[28/Dec/2026 00:56:32] "GET /static/vendor/adminlte/css/adminlte-colors.rtl.min.css HTTP/1.1" 304 0
+[28/Dec/2026 00:56:32] "GET /static/vendor/adminlte/css/adminlte.rtl.min.css HTTP/1.1" 304 0
+[28/Dec/2026 00:56:32] "GET /static/vendor/fontawesome-free/css/all.min.css HTTP/1.1" 304 0
+[28/Dec/2026 00:56:32] "GET /static/vendor/tom-select/tom-select.bootstrap5.min.css HTTP/1.1" 304 0
+[28/Dec/2026 00:56:32] "GET /static/jazzmin/css/main.css HTTP/1.1" 304 0
+[28/Dec/2026 00:56:32] "GET /static/vendor/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 304 0
+[28/Dec/2026 00:56:32] "GET /static/vendor/adminlte/img/AdminLTELogo.png HTTP/1.1" 304 0
+[28/Dec/2026 00:56:32] "GET /static/jazzmin/js/main.js HTTP/1.1" 304 0
+[28/Dec/2026 00:56:32] "GET /static/vendor/adminlte/js/adminlte.min.js HTTP/1.1" 304 0
+[28/Dec/2026 00:56:32] "GET /static/vendor/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+[28/Dec/2026 00:56:32] "GET /static/vendor/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 304 0
+JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
+[28/Dec/2026 00:57:00] "GET /panel-koorosh/password_change/ HTTP/1.1" 200 16236
