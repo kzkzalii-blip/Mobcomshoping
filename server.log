@@ -28,3 +28,10 @@ JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_them
 [28/Dec/2026 00:56:32] "GET /static/vendor/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 304 0
 JAZZMIN_UI_TWEAKS['dark_mode_theme'] is deprecated and ignored. Use default_theme_mode='auto' (or 'light'/'dark') instead. Light themes now support light/dark via data-bs-theme.
 [28/Dec/2026 00:57:00] "GET /panel-koorosh/password_change/ HTTP/1.1" 200 16236
+System check identified some issues:
+
+WARNINGS:
+?: (jazzmin.W005) JAZZMIN_UI_TWEAKS uses AdminLTE 3 tweaks (accent, navbar, sidebar, brand_colour), which are translated for now.
+	HINT: Turn on show_ui_builder and copy its 'Show code' into your settings. See the upgrading docs.
+
+System check identified 1 issue (0 silenced).
